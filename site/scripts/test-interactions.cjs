@@ -32,12 +32,38 @@ console.log('PASS deterministic two-tab keyboard, editions, direct links, notes 
 // Validate production data generically, without assumptions about dates/count/sample-only state.
 const source=fs.readFileSync(__dirname+'/../public/news-data.js','utf8');assert.equal(source.split('// NEWS_DATA_START').length,2);assert.equal(source.split('// NEWS_DATA_END').length,2);
 const raw=JSON.parse(source.split('// NEWS_DATA_START\n')[1].split('\n// NEWS_DATA_END')[0]);assert(Array.isArray(raw));
-// The new schedule takes effect with the Nov 24 evening brief (Beijing time).
-const expectedEditionTime=(date,id)=>id==='am'
+// Keep historical edition labels and the two established release cutovers.
+const dailyFrom='2026-11-30';
+const expectedLegacyTime=(date,id)=>id==='am'
  ? date<'2026-11-25'?'06:00':'09:00'
  : date<'2026-11-24'?'18:00':'20:00';
 
-const dates=new Set();for(const day of raw){assert(/^\d{4}-\d{2}-\d{2}$/.test(day.date));assert(!dates.has(day.date));dates.add(day.date);assert(Array.isArray(day.editions));const ids=new Set();for(const edition of day.editions){assert(['am','pm'].includes(edition.id));assert(!ids.has(edition.id));ids.add(edition.id);assert.equal(typeof edition.sample,'boolean');assert.equal(edition.title,edition.id==='am'?'发哥早报':'发哥晚报');assert.equal(edition.time,expectedEditionTime(day.date,edition.id),day.date+' '+edition.id+' edition time');assert(Array.isArray(edition.items));for(const item of edition.items){for(const field of ['title','summary','source','sourceDate','url'])assert.equal(typeof item[field],'string');assert(item.title.trim()&&item.summary.trim()&&item.source.trim());assert(/^\d{4}-\d{2}-\d{2}$/.test(item.sourceDate));const url=new URL(item.url);assert.equal(url.protocol,'https:');assert(!url.username&&!url.password);}}}
+function validatePublishedNews(days){
+ const dates=new Set();
+ for(const day of days){
+  assert(/^\d{4}-\d{2}-\d{2}$/.test(day.date));
+  assert(!dates.has(day.date));dates.add(day.date);
+  assert(Array.isArray(day.editions));
+  const daily=day.date>=dailyFrom,ids=new Set();
+  if(daily)assert.equal(day.editions.length,1,day.date+' must have exactly one daily edition');
+  for(const edition of day.editions){
+   assert((daily?['daily']:['am','pm']).includes(edition.id),day.date+' edition id');
+   assert(!ids.has(edition.id));ids.add(edition.id);
+   assert.equal(typeof edition.sample,'boolean');
+   if(daily)assert.equal(edition.sample,false,day.date+' daily edition must be published');
+   assert.equal(edition.title,daily?'发哥日报':edition.id==='am'?'发哥早报':'发哥晚报');
+   assert.equal(edition.time,daily?'09:30':expectedLegacyTime(day.date,edition.id),day.date+' '+edition.id+' edition time');
+   assert(Array.isArray(edition.items));
+   if(daily)assert(edition.items.length>0,day.date+' daily edition must contain news');
+   for(const item of edition.items){
+    for(const field of ['title','summary','source','sourceDate','url'])assert.equal(typeof item[field],'string');
+    assert(item.title.trim()&&item.summary.trim()&&item.source.trim());assert(/^\d{4}-\d{2}-\d{2}$/.test(item.sourceDate));
+    const url=new URL(item.url);assert.equal(url.protocol,'https:');assert(!url.username&&!url.password);
+   }
+  }
+ }
+}
+validatePublishedNews(raw);
 for(const base of ['/','/hifage/']){
  const c=boot(base,base+'desk/news/');const shown=c.context.visibleNewsDays(raw);assert.equal(c.els['reading-dates'].children.length,shown.length);const hasReal=raw.some(d=>d.editions.some(e=>e.sample===false&&e.items.length));if(hasReal){assert(shown.every(d=>d.editions.every(e=>e.sample===false)));assert(c.els['reading-notice'].hidden);}else if(shown.length){assert.equal(c.els['reading-notice'].textContent,'历史样例');}
 }
@@ -51,3 +77,33 @@ for(const base of ['/','/hifage/']){
  const empty=boot(base,base+'desk/news/',[]);assert(empty.els['reading-dates'].hidden);assert.equal(empty.els['reading-content'].children[0].textContent,'还没有已发布的资讯。');
 }
 console.log('PASS deterministic mixed sample/real filtering, safe text rendering, empty data, no live fixture');
+
+
+// A new daily report and the older AM/PM archive share the real date tabs and renderer.
+const editionItem=(title)=>({...sampleItem(title,'https://example.com/'+title),sourceDate:'2026-11-29'});
+const legacyDay={date:'2026-11-29',editions:[
+ {id:'am',title:'发哥早报',time:'09:00',sample:false,items:[editionItem('am')]},
+ {id:'pm',title:'发哥晚报',time:'20:00',sample:false,items:[editionItem('pm')]}
+]};
+const daily={id:'daily',title:'发哥日报',time:'09:30',sample:false,items:[editionItem('daily')]};
+const dailyDay={date:dailyFrom,editions:[daily]};
+validatePublishedNews([dailyDay,legacyDay]);
+for(const editions of [[],[daily,daily],[daily,legacyDay.editions[1]],[legacyDay.editions[0]],
+ [{...daily,time:'09:00'}],[{...daily,title:'发哥早报'}],[{...daily,sample:true}],[{...daily,items:[]}]])
+ assert.throws(()=>validatePublishedNews([{...dailyDay,editions}]));
+assert.throws(()=>validatePublishedNews([{...legacyDay,editions:[daily]}]));
+
+for(const base of ['/','/hifage/']){
+ const c=boot(base,base+'desk/news/',[legacyDay,dailyDay]);
+ const tabs=c.els['reading-dates'].children,content=c.els['reading-content'];
+ const headings=()=>content.children.map(group=>group.children[0].children[0].textContent);
+ assert.equal(tabs.length,2);
+ tabs[0].handlers.click();assert.deepEqual(headings(),['发哥日报']);assert.equal(content.children[0].children[1].href,'https://example.com/daily');
+ tabs[0].handlers.keydown({key:'ArrowRight',preventDefault(){}});assert.deepEqual(headings(),['发哥早报','发哥晚报']);
+ assert.equal(content.children[1].children[1].href,'https://example.com/pm');
+ tabs[1].handlers.click();assert.deepEqual(headings(),['发哥早报','发哥晚报']);
+ assert.equal(c.context.defaultNewsDate(dailyFrom),dailyFrom);
+ assert.equal(c.context.defaultNewsDate('2026-12-01'),dailyFrom);
+ assert.equal(c.context.defaultNewsDate(dailyFrom,[legacyDay]),legacyDay.date);
+}
+console.log('PASS daily-only data and display starting Nov 30, including archived AM/PM tabs and rejection of mixed, empty or mistimed editions');
