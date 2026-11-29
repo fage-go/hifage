@@ -3,6 +3,40 @@ export const newsDays =
 // NEWS_DATA_START
 [
   {
+    "date": "2026-11-29",
+    "editions": [
+      {
+        "id": "am",
+        "title": "发哥早报",
+        "time": "09:00",
+        "sample": false,
+        "items": [
+          {
+            "title": "DeepSeek Harness 可以在桌面助手里预览 Office 文档",
+            "summary": "桌面预发布版 v0.2.3-alpha.3 加入实验性 Office 预览插件。文档可在侧栏或浮窗打开，支持缩放和选取内容，幻灯片可全屏播放。这是桌面预览功能，不是 DeepSeek 网页聊天新增了文档编辑。",
+            "source": "DeepSeek Harness 官方预发布说明",
+            "sourceDate": "2026-11-28",
+            "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.3"
+          },
+          {
+            "title": "AI Video Factory 给插画视频加上空间感，保留原旁白",
+            "summary": "开源工具 AI Video Factory 的 Studio 可把已完成的矢量插画剧集切换为空间场景，保留剧本、旁白和原画，再生成时间轴并预览确认。适用于工具自己的矢量流程，不是把任意成片转成 3D。",
+            "source": "AI Video Factory 官方版本说明",
+            "sourceDate": "2026-11-29",
+            "url": "https://github.com/ersinkoc/AI-Video-Factory/releases/tag/v0.7.5"
+          },
+          {
+            "title": "OpenGame 做游戏时能直接搜替换素材",
+            "summary": "OpenGame 主分支在 Studio 对话区加入可搜索目录，能找 2D 角色、地块、界面素材和 3D 模型。支持直接导入的素材会保留来源与许可信息。目前能确认源码已合入，未确认线上版同步。",
+            "source": "OpenGame 官方合并记录 #151",
+            "sourceDate": "2026-11-28",
+            "url": "https://github.com/nexu-io/opengame/pull/151"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-11-28",
     "editions": [
       {
