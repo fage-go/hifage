@@ -33,6 +33,42 @@ export const newsDays =
             "url": "https://github.com/nexu-io/opengame/pull/151"
           }
         ]
+      },
+      {
+        "id": "pm",
+        "title": "发哥晚报",
+        "time": "20:00",
+        "sample": false,
+        "items": [
+          {
+            "title": "本地生图实验：一张构图草稿约 0.2 秒",
+            "summary": "NVAI-open 维护者用 RTX 5060 Ti 16 GB 测试 Jeveration。模型热机后，一张 512×512 图的生成中位数约 0.2 秒，不含保存，冷启动明显更慢。样例能抓住构图和光线，但箱子上的指定英文没写对；它是独立实验，尚未集成到 NVAI-open。",
+            "source": "NVAI-open 维护者测试报告",
+            "sourceDate": "2026-11-29",
+            "url": "https://github.com/Mantux775/NVAI-open/blob/9c4f908ba81154d233d35895b49f64397846a801/docs/JEVERATION.md"
+          },
+          {
+            "title": "Qwen Code 给手机端会话加了长按菜单",
+            "summary": "Qwen Code Web Shell 主分支合入触屏改动：在手机或平板上长按会话或点菜单，可以查看详情、复制 ID、改名或分组，不必先切走正在处理的会话。源码已经合入，暂未核实发布版可用。",
+            "source": "Qwen Code 官方合并记录 #18617",
+            "sourceDate": "2026-11-29",
+            "url": "https://github.com/QwenLM/qwen-code/commit/998cb421a090676753a3ee6a8585396750f2e4e7"
+          },
+          {
+            "title": "Scarlet 修复从表格和演示文稿粘贴时丢文字",
+            "summary": "AI 视频编辑器 Scarlet 的主分支修复了两处消息输入框：从 Excel、Keynote 或 Pages 复制时，如果剪贴板既带文字又带同一段的截图，就优先贴文字。修复已合入源码，未确认进入安装版。",
+            "source": "Scarlet 官方合并记录 #859",
+            "sourceDate": "2026-11-29",
+            "url": "https://github.com/Forward-Future/scarlet/pull/859"
+          },
+          {
+            "title": "Agent Message Queue 可以单查一件任务卡在哪",
+            "summary": "v0.177.0 支持只输出某项任务或看板上的某一栏，也会给出部分启动或交接通知被暂缓的原因。这是 AMQ 自己的任务队列功能。",
+            "source": "Agent Message Queue 官方发布说明",
+            "sourceDate": "2026-11-29",
+            "url": "https://github.com/avivsinai/agent-message-queue/releases/tag/v0.177.0"
+          }
+        ]
       }
     ]
   },
