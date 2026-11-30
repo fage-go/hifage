@@ -3,6 +3,47 @@ export const newsDays =
 // NEWS_DATA_START
 [
   {
+    "date": "2026-11-30",
+    "editions": [
+      {
+        "id": "daily",
+        "title": "发哥日报",
+        "time": "09:30",
+        "sample": false,
+        "items": [
+          {
+            "title": "用 AI 做室内图，可以先摆家具再选机位",
+            "summary": "ComfyUI 插件 Multinode 首个公开版可以先摆放家具和墙体、选好相机角度，再把这个视角交给 FLUX.2 Klein 作为生图参考。适合需要指定构图的室内概念图；作者提供的是 Windows 下的安装流程，不能把它当成多镜头一致性方案。",
+            "source": "Multinode 1.0.0 发布说明",
+            "sourceDate": "2026-11-29",
+            "url": "https://github.com/rmstools/Multinode-Flux2-Klein-for-ComfyUI/releases/tag/v1.0.0"
+          },
+          {
+            "title": "HyperFrames 换素材后，后续编辑还能撤销",
+            "summary": "v0.9.107 修复了 Studio 换素材时，后续编辑可能被挤出撤销历史的问题。新版也修复了并行渲染互相清掉缓存帧的问题，在多核机器上读取视频帧时占用更少内存。",
+            "source": "HyperFrames v0.9.107 发布说明",
+            "sourceDate": "2026-11-30",
+            "url": "https://github.com/heygen-com/hyperframes/releases/tag/v0.9.107"
+          },
+          {
+            "title": "千问代码助手的网页终端，在触屏上也能调出技能",
+            "summary": "Qwen Code v0.29.1 更新了 Web Shell：用手机或平板时，输入斜杠可以打开命令和技能菜单；上下按钮可以翻找之前的输入，不会丢掉还没发送的草稿。这是网页终端更新，不是千问聊天 App 的功能。",
+            "source": "Qwen Code v0.29.1 发布说明",
+            "sourceDate": "2026-11-30",
+            "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.1"
+          },
+          {
+            "title": "OpenCode 桌面版能集中管理自动任务",
+            "summary": "v2.4.3 的桌面界面可以集中查看定时任务和事件触发任务、确认它们会唤醒哪个会话，并暂停或恢复任务。任务机制并非首次推出，这次补的是管理界面。",
+            "source": "OpenCode v2.4.3 发布说明",
+            "sourceDate": "2026-11-30",
+            "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.3"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-11-29",
     "editions": [
       {
