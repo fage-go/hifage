@@ -3,6 +3,61 @@ export const newsDays =
 // NEWS_DATA_START
 [
   {
+    "date": "2026-12-01",
+    "editions": [
+      {
+        "id": "daily",
+        "title": "发哥日报",
+        "time": "09:30",
+        "sample": false,
+        "items": [
+          {
+            "title": "Google 将允许保留搜索记录，同时退出 AI 训练",
+            "summary": "Google 将在未来几个月逐步推出独立开关。账户可以继续保存搜索服务历史，同时拒绝将今后的搜索、地图和购物活动用于生成式 AI 训练。可以到「搜索服务历史记录」查看；这次公告没有说会追溯处理过去的数据。",
+            "source": "Google 搜索官方博客",
+            "sourceDate": "2026-11-30",
+            "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+          },
+          {
+            "title": "豆包工作接入即梦：短剧里有一段不满意，可以单独返修",
+            "summary": "即梦插件和即梦短剧创作插件已接入豆包工作。生成的图片、视频和音频会同步到即梦画布，可以接着对话修改，也可以去画布里编辑。按即梦的介绍，短剧中的问题片段能单独返修，不必从头生成整集。",
+            "source": "即梦 AI 官方公告",
+            "sourceDate": "2026-11-30",
+            "url": "https://www.sina.cn/news/detail/5370956262409896.html"
+          },
+          {
+            "title": "腾讯发布 Chatterfly，随口说的工作进度能整理成文稿",
+            "summary": "腾讯正式发布语音助手 Chatterfly。它会按上下文整理口语，不只是逐字转写。适合试试把一段说得比较乱的项目进度变成周报草稿，发出前仍要核对人名、日期和数字。",
+            "source": "腾讯 Chatterfly 官网",
+            "sourceDate": "2026-11-30",
+            "url": "https://chatterfly.tencent.com/"
+          },
+          {
+            "title": "Anthropic 把下一代模型的预训练推迟至少六周",
+            "summary": "Anthropic CEO 表示，原定 11 月启动的预训练改为计划 1 月启动，主要为加强模型权重保护并改善模型的安全对齐；如果进度不够，还会继续推迟。小规模研发没有暂停，这不是新的 Claude 上线日期。",
+            "source": "Dario Amodei 公开文章",
+            "sourceDate": "2026-11-30",
+            "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+          },
+          {
+            "title": "想找那段没起名字的视频？Mistral 开源了按画面描述检索的模型",
+            "summary": "Clipstral 把文字、图片和视频放进同一套检索模型，给素材建索引后，可以用画面描述找片段。模型权重和推理代码已公开；要在一条长视频里定位到具体秒数，还得自己切片并记录时间。",
+            "source": "Mistral 官方发布",
+            "sourceDate": "2026-11-30",
+            "url": "https://mistral.ai/news/mistral-multimodal-embed/"
+          },
+          {
+            "title": "OpenAI 语音 SDK 修正中文句号后不分句的问题",
+            "summary": "Python Agents SDK v0.26.1 的默认语音流程可以识别没有空格的中文句号、问号和感叹号。接了这套 SDK 的开发者可用连续两句中文检查第一句有没有提前送去合成；更新范围不包括 ChatGPT 的语音模式。",
+            "source": "OpenAI Python Agents SDK v0.26.1",
+            "sourceDate": "2026-12-01",
+            "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.1"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "editions": [
       {
