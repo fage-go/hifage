@@ -3,6 +3,61 @@ export const newsDays =
 // NEWS_DATA_START
 [
   {
+    "date": "2026-12-02",
+    "editions": [
+      {
+        "id": "daily",
+        "title": "发哥日报",
+        "time": "09:30",
+        "sample": false,
+        "items": [
+          {
+            "title": "百度开源图片转 SVG 工具，图标可以拆开改颜色",
+            "summary": "百度发布 Unlimited SVG，可以把 PNG、JPG 等位图转成可编辑的 SVG。官方仓库提供在线试玩入口；想改图标配色，可以先拿一张不含隐私的扁平图试试，再用矢量编辑器检查哪些部件能单独选中。",
+            "source": "百度 Unlimited SVG 官方仓库",
+            "sourceDate": "2026-12-01",
+            "url": "https://github.com/baidu/Unlimited-SVG"
+          },
+          {
+            "title": "Google 相册可以按一句话找素材，还能自动卡点剪视频",
+            "summary": "Google 相册的「视频制作器」更新后，可以用文字描述找出相关照片和视频，选模板和配乐后自动按节拍剪辑。Google 表示已面向全球提供；在兼容的 Android 设备上打开相册的「创建」页查看入口。",
+            "source": "Google 相册官方博客",
+            "sourceDate": "2026-12-02",
+            "url": "https://blog.google/products-and-platforms/products/photos/google-photos-video-maker/"
+          },
+          {
+            "title": "Google 反重力重置 Gemini 额度，两个模型将退出选单",
+            "summary": "Antigravity 团队的 Varun Mohan 宣布为所有 Antigravity 用户重置 Gemini 额度，并表示 Gemini 3.8 Flash 和 Argon 将退出该产品的模型选择器。更新只涉及 Antigravity，不等于 Gemini 聊天或 API 额度也重置。",
+            "source": "Varun Mohan 的 X 原帖",
+            "sourceDate": "2026-12-01",
+            "url": "https://x.com/_mohansolo/status/2127648858826223888"
+          },
+          {
+            "title": "阶跃星辰 Step 5 正式开放 API，单价与预览版相同",
+            "summary": "正式模型 ID 为 step-5。每百万 token 的价格是未命中缓存输入 1 美元、命中缓存输入 0.10 美元、输出 2.70 美元（含推理）。如果原来用的是 Preview，换模型时可以用同一个任务比较实际消耗和结果。",
+            "source": "阶跃星辰官方发布",
+            "sourceDate": "2026-12-01",
+            "url": "https://www.stepfun.com/step-5"
+          },
+          {
+            "title": "AWS 在 Athena 预览 DuckDB，能把本地试过的查询搬到云端",
+            "summary": "Amazon Athena 新增 DuckDB 引擎预览，可查询 S3 文件和 Glue 目录，东京在首批五个区域内。可以先在本地用两张小表跑一次关联查询，再拿相同数据在云端核对结果；默认托管结果只保留 24 小时。",
+            "source": "AWS 官方公告",
+            "sourceDate": "2026-12-02",
+            "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb/"
+          },
+          {
+            "title": "Ai2 开放一款靠模拟搜索练出来的研究助手",
+            "summary": "Ai2 发布 DR Tulu 2，开放 40 亿参数模型权重、训练框架和模拟环境。它在离线搭好的资料库里练搜索，不代表实际查资料时可以不用检索。可以用两份相关材料和一份干扰材料，检查它是否引用对了依据。",
+            "source": "Ai2 官方博客",
+            "sourceDate": "2026-12-02",
+            "url": "https://allenai.org/blog/dr-tulu2"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-01",
     "editions": [
       {
