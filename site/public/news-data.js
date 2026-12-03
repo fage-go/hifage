@@ -3,6 +3,47 @@ export const newsDays =
 // NEWS_DATA_START
 [
   {
+    "date": "2026-12-03",
+    "editions": [
+      {
+        "id": "daily",
+        "title": "发哥日报",
+        "time": "09:30",
+        "sample": false,
+        "items": [
+          {
+            "title": "ChatGPT Plus 也能用 Dots，不用为了开通它升 Pro",
+            "summary": "OpenAI 开始向受支持地区的 Plus 用户逐步开放 Dots，欧洲经济区、英国和瑞士也纳入开放范围。Plus 用户可在电脑浏览器登录个人工作区查看入口；让 Dots 跑 Work 或 Codex 任务，仍会计入对应额度。",
+            "source": "OpenAI 官方公告",
+            "sourceDate": "2026-12-02",
+            "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+          },
+          {
+            "title": "剪好的视频只剩一条混音？ComfyUI 新增音频分轨",
+            "summary": "ComfyUI v0.47.0 接入 Seed Audio 1.5，官方工作流可把一条混音拆成人声、音乐和音效三轨。适合想换背景音乐但手里没有分轨的创作者；这是使用 Comfy Credits 的合作伙伴节点，不是免费离线功能。",
+            "source": "ComfyUI 官方版本说明",
+            "sourceDate": "2026-12-02",
+            "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0"
+          },
+          {
+            "title": "Qoder 开放 QBot 试用，订阅用户可领 1,000 积分",
+            "summary": "QBot 是在云端持续运行的 AI 助手。Qoder 订阅用户可在最新版客户端的权益中心领取试用积分，领取和使用均截至北京时间 12 月 17 日 23:59；积分只抵扣 QBot 自己执行的任务，不覆盖它转交给其他 Qoder Agent 的任务。",
+            "source": "Qoder 官方活动说明",
+            "sourceDate": "2026-12-02",
+            "url": "https://docs.qoder.com/events/qbot"
+          },
+          {
+            "title": "HyperFrames 修复反复剪辑、切换播放时的预览问题",
+            "summary": "v0.10.9 不再保留已经丢弃的预览，快速点「暂停、播放、暂停」时也会以最后一次暂停为准。常在预览里反复对齐画面和声音的人，可以更新后拿原项目确认。",
+            "source": "HyperFrames 官方更新日志",
+            "sourceDate": "2026-12-02",
+            "url": "https://hyperframes.heygen.com/changelog"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-02",
     "editions": [
       {
