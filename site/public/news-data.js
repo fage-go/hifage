@@ -3,6 +3,47 @@ export const newsDays =
 // NEWS_DATA_START
 [
   {
+    "date": "2026-12-04",
+    "editions": [
+      {
+        "id": "daily",
+        "title": "发哥日报",
+        "time": "09:30",
+        "sample": false,
+        "items": [
+          {
+            "title": "即梦出了桌面客户端，整个素材文件夹能拖进画布",
+            "summary": "即梦宣布上线 PC 客户端，可把本地图片、视频和音频批量拖入桌面画布，再接到导演台和时间线继续剪。官方称生成的素材可按项目或会话自动存到本地；这次公告没有公布统一的免费额度。",
+            "source": "即梦 AI 官方微博",
+            "sourceDate": "2026-12-03",
+            "url": "https://www.sina.cn/news/detail/5372040418951587.html"
+          },
+          {
+            "title": "豆包工作向企业开放 AI 同事，飞书群里能让团队一起用",
+            "summary": "豆包工作宣布向企业客户开放「AI 同事」，可由企业审批并授权，在飞书群里跟进任务、整理进度和写周报。飞书说明，新用户从创建首个团队成员起可试用 14 天；不是个人账号默认开通。",
+            "source": "飞书官方帮助中心",
+            "sourceDate": "2026-12-03",
+            "url": "https://www.feishu.cn/hc/zh-CN/articles/102579641613-ai-%E5%90%8C%E4%BA%8B%E7%94%A8%E9%87%8F%E4%B8%8E%E9%A2%9D%E5%BA%A6%E8%AF%B4%E6%98%8E"
+          },
+          {
+            "title": "Tibo 确认第二轮 Codex 重置完成，具体影响看账户用量",
+            "summary": "Tibo 在北京时间 12 月 3 日下午发帖确认重置完成，但未说明各套餐和用量窗口分别如何处理。若界面没有变化，先查看自己账户里各窗口的剩余额度和下次刷新时间。",
+            "source": "Tibo 的 X 原帖",
+            "sourceDate": "2026-12-03",
+            "url": "https://x.com/thsottiaux/status/2128395632465576043"
+          },
+          {
+            "title": "Gemini API 开放预览：对话中途换规则，不用重算前文",
+            "summary": "Google 在 Interactions API 中预览对话中途更新系统指令和函数工具的能力，已缓存的对话前缀可继续复用。对需要跑很多轮、规则又会中途变化的应用更实用；不是 Gemini 聊天界面的新设置。",
+            "source": "Google 官方博客",
+            "sourceDate": "2026-12-04",
+            "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-03",
     "editions": [
       {
