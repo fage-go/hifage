@@ -3,6 +3,40 @@ export const newsDays =
 // NEWS_DATA_START
 [
   {
+    "date": "2026-12-05",
+    "editions": [
+      {
+        "id": "daily",
+        "title": "发哥日报",
+        "time": "09:30",
+        "sample": false,
+        "items": [
+          {
+            "title": "Premiere 可以叫 After Effects 做动效，再放回时间线",
+            "summary": "Adobe 开放了双应用协作测试。在 Premiere 里描述片头、字幕条或转场，After Effects 会建立可编辑的合成，Premiere 再把它作为链接素材导入。两款都要用匹配的 Beta 版本（27.1x66 或更新），并登录 Adobe 账号、有足够的生成积分。",
+            "source": "Adobe 官方社区",
+            "sourceDate": "2026-12-05",
+            "url": "https://community.adobe.com/announcements-732/now-in-beta-agentic-collaboration-in-premiere-between-premiere-and-after-effects-ai-assistants-1659190"
+          },
+          {
+            "title": "千问开放首个 Qwen4 权重，图片和视频也能作为输入",
+            "summary": "千问团队发布 Qwen4-35B-A3B，权重采用 Apache 2.0 许可，可从 Hugging Face 和魔搭下载。它能读文字、图片和视频，输出是文字。官方表示量化版可在单张显卡上运行，具体是否跑得动仍要看显存和输入长度。",
+            "source": "千问团队 Hugging Face 模型卡",
+            "sourceDate": "2026-12-04",
+            "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+          },
+          {
+            "title": "Codex 终端版能直接新建和继续云端会话",
+            "summary": "Codex CLI 0.174.0 加入从终端发起或接续云端会话的入口，也可以在任务中心同时查看本地任务和已连接的云任务。这是入口和管理方式的更新，不代表套餐额度增加。",
+            "source": "OpenAI Codex 官方 GitHub",
+            "sourceDate": "2026-12-04",
+            "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-04",
     "editions": [
       {
