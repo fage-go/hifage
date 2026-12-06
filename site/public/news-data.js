@@ -3,6 +3,47 @@ export const newsDays =
 // NEWS_DATA_START
 [
   {
+    "date": "2026-12-06",
+    "editions": [
+      {
+        "id": "daily",
+        "title": "发哥日报",
+        "time": "09:30",
+        "sample": false,
+        "items": [
+          {
+            "title": "AI 短片有一句配音不对，可以只补这一句",
+            "summary": "BaoCut 3.21.3 新增豆包 Seed Audio 1.5，配音面板也加入了兼容的本地语音选项。比如画外音说错一句，可以单独生成并替换那段音频，字幕仍可独立编辑。云端语音需要开通火山方舟相应模型，按生成用量计费。",
+            "source": "BaoCut 官方发布页",
+            "sourceDate": "2026-12-05",
+            "url": "https://github.com/jimliu/baocut/releases/tag/baocut-v3.21.3-build.105"
+          },
+          {
+            "title": "YouTube 开始把纯 AI 歌曲排除在订阅分成之外",
+            "summary": "YouTube 正逐步将完全由 AI 生成的歌曲排除在音乐订阅收益分配之外，并向参与的艺人及其代表推出歌声相似度检测，匹配后由艺人决定是否申请下架。这不是禁止上传所有用过 AI 的音乐，也不是公告取消所有渠道的分成。",
+            "source": "YouTube 官方博客",
+            "sourceDate": "2026-12-05",
+            "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
+          },
+          {
+            "title": "Acrobat 网页版可以单独分享一页总结或一段播客",
+            "summary": "Adobe 的 12 月更新说明显示，PDF Spaces 现在能单独分享其中生成的互动报告、演示文稿、播客、笔记或摘要幻灯片，不必把整个空间共享出去。适合只把整理好的结果交给同事，分享前仍要检查成品本身有没有敏感内容。",
+            "source": "Adobe Acrobat 网页版更新说明",
+            "sourceDate": "2026-12-05",
+            "url": "https://helpx.adobe.com/acrobat/web/whats-new/release-notes.html"
+          },
+          {
+            "title": "OpenAI 和 Anthropic 说，他们要提前更换部分系统的加密标准",
+            "summary": "两家在联合声明中表示，测试未发布模型时各自发现了部分现有加密技术的弱点，并已报告。两家公司计划把自身系统的迁移提前到 2027 年上半年，关键系统更早完成；声明称新一代 NIST 抗量子标准不受这些发现影响，公众没有面临即时威胁。",
+            "source": "OpenAI 与 Anthropic 联合声明",
+            "sourceDate": "2026-12-05",
+            "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-05",
     "editions": [
       {
