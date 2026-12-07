@@ -3,6 +3,33 @@ export const newsDays =
 // NEWS_DATA_START
 [
   {
+    "date": "2026-12-07",
+    "editions": [
+      {
+        "id": "daily",
+        "title": "发哥日报",
+        "time": "09:30",
+        "sample": false,
+        "items": [
+          {
+            "title": "Invoke 7 把 AI 生图、分层修图和带声视频放进同一个工作台",
+            "summary": "InvokeAI 7.0 正式版重做了画布，加入图层组、混合模式和 PSD 导出，还能按文字说明搜索图库。独立视频面板支持 MiniMax H3、LTX-2.5 等模型，支持音频的模型可一并生成声音；本地运行仍要看模型和硬件。",
+            "source": "InvokeAI 官方 GitHub",
+            "sourceDate": "2026-12-07",
+            "url": "https://github.com/invoke-ai/InvokeAI/releases/tag/v7.0.0"
+          },
+          {
+            "title": "Ultralytics YOLO 更新：一张图默认最多保留 1,000 个检测结果",
+            "summary": "8.4.228 将预测默认检测结果上限从 300 提到 1,000，分割遮罩也默认按原图尺寸输出。拥挤场景不容易因上限而少输出结果，但这不代表模型识别更准；原尺寸遮罩也可能更占内存。",
+            "source": "Ultralytics 官方 GitHub",
+            "sourceDate": "2026-12-06",
+            "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.228"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-06",
     "editions": [
       {
