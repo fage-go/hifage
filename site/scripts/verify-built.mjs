@@ -1,4 +1,4 @@
-import {pixelSkills,skillArchivePath,skillDownload} from '../public/skill-catalog.js';
+import {pixelSkills,skillArchivePath,skillDownload,skillGuideSlug} from '../public/skill-catalog.js';
 import {readFileSync,existsSync,readdirSync,statSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import assert from 'node:assert/strict';
@@ -22,9 +22,17 @@ for(const [name,html]of [['index.html',home],['skills/index.html',skills],['proj
 }
 assert(project.includes('通知了 / MagicNotice'));assert(project.includes('非商业许可')&&project.includes('PolyForm Noncommercial 1.0.0')&&!project.includes('源码公开 · 非商业许可'));assert(project.includes('data-transfer="magicnotice"'));assert(project.includes('id="release-heading"'));assert(!project.includes('https://github.com/fage-go/magicnotice/releases'));assert(!project.includes('.apk'));
 for(const id of ['backpack-title','backpack-slots','backpack-actions','backpack-actor','backpack-qr'])assert(home.includes('id="'+id+'"'));
-const finder=readFileSync(root+'finder-data.js','utf8');assert(readFileSync(root+'app.js','utf8').includes('./finder-data.js?v=skill-relay-v2'));assert(finder.includes('./skill-catalog.js?v=skill-relay-v2'));assert(finder.includes('./projects/magicnotice/#release-heading'));assert(!finder.includes('https://github.com/fage-go/magicnotice/releases'));assert(!finder.includes('releases/latest'));for(const m of finder.matchAll(/(?:icon|qr):'\.\/([^']+)'/g))assert(existsSync(root+m[1]),m[1]);
-for(const item of pixelSkills){const file=skillDownload(item.id);assert(skills.includes('href="'+file+'" download="'+item.id+'.zip"'));const page=readFileSync(root+'skills/'+item.id+'/index.html','utf8');assert(page.includes(item.title));assert(page.includes('href="'+file+'" download="'+item.id+'.zip"'));assert(page.includes('SKILL.md'));assert(page.includes('CODEX_HOME'));const bytes=readFileSync(root+skillArchivePath(item.id,'/').slice(1));assert.equal(bytes.readUInt32LE(0),0x04034b50);}
+const finder=readFileSync(root+'finder-data.js','utf8');assert(readFileSync(root+'app.js','utf8').includes('./finder-data.js?v=skill-relay-v3'));assert(finder.includes('./skill-catalog.js?v=skill-relay-v3'));assert(finder.includes('./projects/magicnotice/#release-heading'));assert(!finder.includes('https://github.com/fage-go/magicnotice/releases'));assert(!finder.includes('releases/latest'));for(const m of finder.matchAll(/(?:icon|qr):'\.\/([^']+)'/g))assert(existsSync(root+m[1]),m[1]);
+for(const item of pixelSkills){const file=skillDownload(item.id);assert(skills.includes('href="'+file+'" download="'+item.id+'.zip"'));const page=readFileSync(root+'skills/'+skillGuideSlug(item.id)+'/index.html','utf8');assert(page.includes(item.title));assert(page.includes('href="'+file+'" download="'+item.id+'.zip"'));assert(page.includes('SKILL.md'));assert(page.includes('CODEX_HOME'));const bytes=readFileSync(root+skillArchivePath(item.id,'/').slice(1));assert.equal(bytes.readUInt32LE(0),0x04034b50);}
+const sciencePath=base+'skills/science-animation/';
+const science=readFileSync(root+'skills/science-animation/index.html','utf8');
+const legacy=readFileSync(root+'skills/fage-science-animation-v1-0-0/index.html','utf8');
+assert(science.includes('<h1>科普动画</h1>'));
+assert(science.includes('版本：1.0.0'));
+assert(skills.includes('href="'+sciencePath+'"'));
+assert(!skills.includes('href="'+base+'skills/fage-science-animation-v1-0-0/"'));
+assert(legacy.includes('http-equiv="refresh"') && legacy.includes(sciencePath));
 const content=readFileSync(root+'content.js','utf8');assert.equal((content.match(/image:/g)||[]).length,5);
 console.log('PASS generated home, Skills, download domain plus existing ZIPs and guidance, local URLs, 5 poses, exact original QR; base='+base);
 
-for(const category of ['skills','news','notes','games','projects']){const page=readFileSync(root+'desk/'+category+'/index.html','utf8');assert(page.includes('data-base="'+base+'"'));assert(page.includes('href="'+base+'backpack.css"'));assert(page.includes('src="'+base+'app.js?v=skill-relay-v2"'));assert(page.includes('嗨，我是发哥。'));}console.log('PASS five independent static backpack paths, unchanged home and non-colliding Skills/project routes');
+for(const category of ['skills','news','notes','games','projects']){const page=readFileSync(root+'desk/'+category+'/index.html','utf8');assert(page.includes('data-base="'+base+'"'));assert(page.includes('href="'+base+'backpack.css"'));assert(page.includes('src="'+base+'app.js?v=skill-relay-v3"'));assert(page.includes('嗨，我是发哥。'));}console.log('PASS five independent static backpack paths, unchanged home and non-colliding Skills/project routes');

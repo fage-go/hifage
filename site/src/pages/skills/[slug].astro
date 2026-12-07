@@ -1,7 +1,7 @@
 ---
 import {getCollection,render} from 'astro:content';
-import {skillDownload} from '../../../public/skill-catalog.js';
-export async function getStaticPaths(){return (await getCollection('skills')).filter(item=>item.data.published).map(skill=>({params:{slug:skill.id},props:{skill}}));}
+import {skillDownload,skillGuideSlug} from '../../../public/skill-catalog.js';
+export async function getStaticPaths(){return (await getCollection('skills')).filter(item=>item.data.published).map(skill=>({params:{slug:skillGuideSlug(skill.id)},props:{skill}}));}
 const {skill}=Astro.props;
 const {Content}=await render(skill);
 const base=import.meta.env.BASE_URL;

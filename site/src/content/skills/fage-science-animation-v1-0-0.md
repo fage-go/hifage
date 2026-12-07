@@ -1,5 +1,5 @@
 ---
-title: "发哥科普动画"
+title: "科普动画"
 description: "从一个真实问题出发，查资料、定知识脉络和分镜，再用图与动效把答案讲清楚。"
 published: true
 downloadId: "fage-science-animation-v1-0-0"
