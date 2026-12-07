@@ -24,6 +24,13 @@ export const newsDays =
             "source": "Ultralytics 官方 GitHub",
             "sourceDate": "2026-12-06",
             "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.228"
+          },
+          {
+            "title": "【观察·未证实】GPT‑6.3 Sol 疑似灰度，网友从回答变化推测",
+            "summary": "X 用户 @TokenGremlin 称，ChatGPT Work 的 GPT‑6.2 Ultra 有时会在不联网的情况下回答 GLM‑5.2 的发布日期，据此猜测有请求被切到了 GPT‑6.3 Sol。另一则帖子沿用相同测试，不能算独立佐证；单题回答无法识别实际模型，截至截稿未见可验证的模型 ID 或 OpenAI 确认。",
+            "source": "X · @TokenGremlin（网友观察）",
+            "sourceDate": "2026-12-07",
+            "url": "https://x.com/TokenGremlin/status/2129691123643974039"
           }
         ]
       }
