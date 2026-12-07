@@ -7,7 +7,7 @@ import {SKILL_ARCHIVES} from './skill-archives.mjs';
 const liveOrigin='https://hifage.com', worker='https://download.hifage.com';
 const site=new URL('../../site/',import.meta.url);
 const manifest=JSON.parse(readFileSync(new URL('skill-archives.json',site),'utf8'));
-for(const {id,bytes,sha256} of manifest)assert.deepEqual(SKILL_ARCHIVES[id+'.zip'],{bytes,sha256});
+for(const {id,bytes,sha256} of manifest.filter(entry=>entry.delivery!=='site'))assert.deepEqual(SKILL_ARCHIVES[id+'.zip'],{bytes,sha256});
 const archives=new Map(Object.entries(SKILL_ARCHIVES).map(([file,{bytes,sha256}])=>{
  const expected=readFileSync(new URL('public/downloads/skills/'+file,site));
  assert.equal(expected.length,bytes);assert.equal(createHash('sha256').update(expected).digest('hex'),sha256);

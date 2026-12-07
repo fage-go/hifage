@@ -52,5 +52,32 @@
     "entries": [
       "dot-work-foundation/SKILL.md"
     ]
+  },
+  {
+    "id": "fage-science-animation-v1-0-0",
+    "delivery": "site",
+    "bytes": 36103,
+    "sha256": "fcbec23d7f228bc3ca079f960cd9ee5ef7613f21d144ac5c6c84640942e05fea",
+    "entries": [
+      "fage-science-animation/README.md",
+      "fage-science-animation/SKILL.md",
+      "fage-science-animation/VERSION",
+      "fage-science-animation/assets/daxue-naming-plan.json",
+      "fage-science-animation/assets/daxue-plan.json",
+      "fage-science-animation/assets/daxue-question-closure-plan.json",
+      "fage-science-animation/references/daxue-demo.md",
+      "fage-science-animation/references/daxue-naming.md",
+      "fage-science-animation/references/image-assets.md",
+      "fage-science-animation/references/interactive-figures.md",
+      "fage-science-animation/references/production.md",
+      "fage-science-animation/references/question-closure.md",
+      "fage-science-animation/references/research-to-outline.md",
+      "fage-science-animation/references/shot-plan.md",
+      "fage-science-animation/references/story-and-evidence.md",
+      "fage-science-animation/references/topic-smoke-tests.md",
+      "fage-science-animation/references/visual-direction.md",
+      "fage-science-animation/scripts/check_plan.py",
+      "fage-science-animation/scripts/render_daxue.py"
+    ]
   }
 ]
