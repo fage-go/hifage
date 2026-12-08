@@ -3,6 +3,47 @@ export const newsDays =
 // NEWS_DATA_START
 [
   {
+    "date": "2026-12-08",
+    "editions": [
+      {
+        "id": "daily",
+        "title": "发哥日报",
+        "time": "09:30",
+        "sample": false,
+        "items": [
+          {
+            "title": "几张产品照，Google 的 Pomelli 能剪成一条竖屏宣传片",
+            "summary": "Google Labs 的 Pomelli 增加三种做法：几张产品照生成带品牌配色、文字和音乐的多镜头竖片，手机原片自动挑高光，单张照片做成短循环。实验期免费，面向支持地区的 18 岁以上英文用户；做品牌宣传片前要先建 Pomelli Business Profile。",
+            "source": "Google Labs 官方博客",
+            "sourceDate": "2026-12-08",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/"
+          },
+          {
+            "title": "阿里 HappyWan 上线，单次可生成最长 45 秒的带声视频",
+            "summary": "阿里云和 fal 的资料显示，HappyWan 可用文字、图片或参考素材生成视频，单条最长 45 秒，并同步生成对白、音乐或音效；平台也提供局部编辑、续写等入口。45 秒是规格上限，不代表每条都能稳定出片。",
+            "source": "fal 官方发布页",
+            "sourceDate": "2026-12-08",
+            "url": "https://fal.ai/happy-wan"
+          },
+          {
+            "title": "Codex 的 Capture 插件能把页面操作录成演示",
+            "summary": "OpenAI 发布了可选的 Capture 插件。它可以为已运行的应用做单张截图、改前改后对照，或录一段短演示供审阅。要先能打开应用并具备录制权限；企业工作区需管理员开放插件。录完可以先留本地检查，再决定是否附到 PR。",
+            "source": "OpenAI 帮助中心",
+            "sourceDate": "2026-12-08",
+            "url": "https://help.openai.com/en/articles/20001731-capturing-screenshots-and-videos-in-codex"
+          },
+          {
+            "title": "HyperFrames 给字幕开发者补上了剪辑后的时间对齐",
+            "summary": "HyperFrames 0.10.18 增加字幕时间映射函数，能按剪切、片段起点和固定倍速重新计算字幕位置。它目前是给开发者接入的函数，不能理解为在 Studio 界面里剪完就会自动重排字幕。",
+            "source": "HyperFrames 官方 GitHub",
+            "sourceDate": "2026-12-07",
+            "url": "https://github.com/heygen-com/hyperframes/releases/tag/v0.10.18"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "editions": [
       {
