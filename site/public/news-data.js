@@ -3,6 +3,40 @@ export const newsDays =
 // NEWS_DATA_START
 [
   {
+    "date": "2026-12-09",
+    "editions": [
+      {
+        "id": "daily",
+        "title": "发哥日报",
+        "time": "09:30",
+        "sample": false,
+        "items": [
+          {
+            "title": "Google 的 Nano Banana 3 能把一张图拆成图层再改",
+            "summary": "可以把现有图片拆成背景、物件和文字，再单独调整。通过 Google Flow 或 API 请求 SVG 输出时，文字还可以继续编辑。想改旧海报的标题或挪动商品，不必每次重做整张图。",
+            "source": "Google DeepMind 官方博客",
+            "sourceDate": "2026-12-09",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+          },
+          {
+            "title": "研究者用 Claude 从旧望远镜数据里找到一颗矮行星候选",
+            "summary": "多伦多大学研究者借助 Claude Fable 5.2 搜索公开档案，找到一颗此前未识别的矮行星候选。另一组研究者也独立找到同一目标，另有历史观测数据支持；目前仍是候选，不是已确认的新行星。",
+            "source": "Anthropic 官方研究博客",
+            "sourceDate": "2026-12-09",
+            "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+          },
+          {
+            "title": "OpenAI 分享用 Codex 协助排查微软软件漏洞的案例",
+            "summary": "OpenAI 公开了一次与微软协作的案例：团队借助 Codex 和 Daybreak 辨别影响范围并协调修复。这是面向防守方的处置经验，不是新模型发布。",
+            "source": "OpenAI 官方博客",
+            "sourceDate": "2026-12-09",
+            "url": "https://openai.com/index/vulnerability-response-with-ai/"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "editions": [
       {
