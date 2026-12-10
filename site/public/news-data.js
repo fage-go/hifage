@@ -3,6 +3,54 @@ export const newsDays =
 // NEWS_DATA_START
 [
   {
+    "date": "2026-12-10",
+    "editions": [
+      {
+        "id": "daily",
+        "title": "发哥日报",
+        "time": "09:30",
+        "sample": false,
+        "items": [
+          {
+            "title": "Gemini 进了工作邮箱，可以接手一串办公任务",
+            "summary": "Google 开始在 Workspace 推出 Gemini 助手。符合条件的用户可从 Gmail 把邮件交给它，让它查资料、拟回复或协调日程；对外发送前会请你确认。新自助开通的 Business Standard、Plus 先在应用内逐步获得入口，Starter 首批只有独立入口；个人 Google One 不在首批。团队 minis 先行预览。",
+            "source": "Google Workspace 官方博客",
+            "sourceDate": "2026-12-09",
+            "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
+          },
+          {
+            "title": "昆仑万维的 SkyAudio 可以只改一句台词，保留配乐",
+            "summary": "Skywork AI 推出 SkyAudio-V1。它既能按描述生成对白和环境声，也能按指令编辑已有录音，例如替换一句台词、尽量保留原声线和背景音乐。官方仓库公开了评测资料和样例，实际调用走 Mureka API，目前为内测，不能把公开仓库当作可本地运行的模型权重。",
+            "source": "Skywork AI 官方 GitHub",
+            "sourceDate": "2026-12-09",
+            "url": "https://github.com/SkyworkAI/SkyAudio-V1"
+          },
+          {
+            "title": "问一次 ChatGPT 耗多少电？OpenAI 公布了自己的抽样数据",
+            "summary": "OpenAI 抽查 2026 年 7 月的 ChatGPT 和 Codex 请求：推理用电中位数是 0.33 瓦时，平均数是 2.9 瓦时。报告还把机房耗水和发电耗水分开估算，后者只有美国站点数据。这是推理快照，不含训练、建机房或芯片制造，不能拿来代表整个 AI 行业。",
+            "source": "OpenAI 官方研究说明",
+            "sourceDate": "2026-12-09",
+            "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+          },
+          {
+            "title": "Google AI Ultra 额外给了第三方编程工具一份试用额度",
+            "summary": "Google 对符合地区资格的个人 Ultra 订户开启试点：在 OpenCode、OpenClaw、Amp 等七款工具里连接订阅，就能用一份独立月度额度调用 Gemini，不占 Antigravity 原有额度。公告写明试点到 2027 年 1 月 9 日；工具自己的可选服务仍可能收费。",
+            "source": "Google 官方博客",
+            "sourceDate": "2026-12-10",
+            "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+          },
+          {
+            "title": "【观察·未证实】Codex 终端继续接入 Dot，代码里多了自动化卡片",
+            "summary": "OpenAI 的公开仓库在原有实验性 Dot 对话代码后，新增了在终端显示自动化审核卡片的提交。公开代码能确认功能在开发，原先的 /dot 入口位于默认关闭的实验开关后；截至截稿，未核实普通用户已可用，也没看到正式开放日期。",
+            "source": "OpenAI Codex 官方 GitHub",
+            "sourceDate": "2026-12-09",
+            "url": "https://github.com/openai/codex/commit/9290ff0e340376325dc9ebee0a23f449fadaa91a"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "editions": [
       {
