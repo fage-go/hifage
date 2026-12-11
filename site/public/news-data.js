@@ -3,6 +3,54 @@ export const newsDays =
 // NEWS_DATA_START
 [
   {
+    "date": "2026-12-11",
+    "editions": [
+      {
+        "id": "daily",
+        "title": "发哥日报",
+        "time": "09:30",
+        "sample": false,
+        "items": [
+          {
+            "title": "Claude Duet 不用排队了，能主动跟进邮件和日程",
+            "summary": "Anthropic 结束 Claude Duet 的研究预览。它可查看你授权的邮箱、日历等工具，主动整理待办、起草回复或跟进事项。符合地区条件的 Pro、Max、Ultra 和 Team 用户可在网页、Mac、iOS 和 Android 使用；欧洲经济区、英国和瑞士暂未开放。",
+            "source": "Anthropic 官方更新日志",
+            "sourceDate": "2026-12-11",
+            "url": "https://claude.com/changelog/claude-duet-out-of-research-preview"
+          },
+          {
+            "title": "ChatGPT 和 Codex 改了侧栏，最近使用能找到文档和幻灯片",
+            "summary": "OpenAI 团队的 Ed Bayes 公布网页版和桌面端界面更新：左侧栏可自定义，最近使用会列出 Pages 和幻灯片，会话界面也更简洁。发布帖没有说明各账号的到达时间，也不是新模型或额度重置。",
+            "source": "OpenAI 团队成员 Ed Bayes 的发布帖",
+            "sourceDate": "2026-12-11",
+            "url": "https://x.com/edbayes/status/2131080065643667891"
+          },
+          {
+            "title": "Google 更新语音转文字，录音最长能一次转 8 小时",
+            "summary": "Google 发布 Gemini Transcribe 1 和实时版 Transcribe Live 1。文件版可转写最长 8 小时的录音并给每个词加时间戳；若要自动区分说话人，单段上限是 15 分钟。开发者可在 AI Studio 和 Gemini API 试用；新技术也用在 Gemini 应用和 YouTube 自动字幕。",
+            "source": "Google 官方博客",
+            "sourceDate": "2026-12-11",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+          },
+          {
+            "title": "Meta 的 Muse 加了 Adobe 和 HubSpot 等小生意工具",
+            "summary": "Muse 新增 Adobe、HubSpot、Hootsuite 和 Zendesk 等连接器。你可把授权接入的业务资料和 Meta 上的内容、广告活动一起看，让它草拟下周的 Facebook 帖子或找出值得复盘的广告。可免费开始，但连接器按市场和账号开放，发布、发送或花钱前需要你批准。",
+            "source": "Meta for Business 官方公告",
+            "sourceDate": "2026-12-11",
+            "url": "https://www.facebook.com/business/news/more-ways-to-grow-your-small-business-with-muse"
+          },
+          {
+            "title": "OpenAI 用现有 Astra 在部分实验中把显微数据还原成 3D 图",
+            "summary": "OpenAI 和 Ligo Biosciences 公布了一组 100 道冷冻电镜分析任务。已经发布的 GPT‑6.2 Astra 在部分数据上几小时内重建了分子结构图，有案例的分辨率与专家结果相当。这是研究评估，不代表所有样品都能得到同样结果，也不是新模型发布。",
+            "source": "OpenAI 官方研究说明",
+            "sourceDate": "2026-12-11",
+            "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "editions": [
       {
