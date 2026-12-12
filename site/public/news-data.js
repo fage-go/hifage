@@ -3,6 +3,26 @@ export const newsDays =
 // NEWS_DATA_START
 [
   {
+    "date": "2026-12-12",
+    "editions": [
+      {
+        "id": "daily",
+        "title": "发哥日报",
+        "time": "09:30",
+        "sample": false,
+        "items": [
+          {
+            "title": "GPT‑6.3 Astra 正式发布，视频和录音可以直接问",
+            "summary": "OpenAI 开始向 ChatGPT 和 Codex 的 Plus、Pro、Business、Edu、Enterprise 用户推送 GPT‑6.3 Astra，并开放 API。音视频理解随版本逐步开放；Codex 新增可在设置里开启的 Persistent 长任务模式。Plus、Pro、Business 同档订阅的 6.3 Astra 用量是 6.2 Astra 的 3 倍。",
+            "source": "OpenAI 官方发布",
+            "sourceDate": "2026-12-12",
+            "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "editions": [
       {
