@@ -3,6 +3,33 @@ export const newsDays =
 // NEWS_DATA_START
 [
   {
+    "date": "2026-12-13",
+    "editions": [
+      {
+        "id": "daily",
+        "title": "发哥日报",
+        "time": "09:30",
+        "sample": false,
+        "items": [
+          {
+            "title": "GPT‑6.3 Astra 在 Agent Arena 实际任务榜排第二",
+            "summary": "Arena 公布了 GPT‑6.3 Astra（Max）的首轮成绩：综合 1,385 分、排名第 2；同样用 Max 的 6.2 Astra 排第 13。单看任务完成度，6.3 Astra 排第 4。这个榜单来自真实用户在 Arena 跑的任务，不等于每种工作都能一次做对。",
+            "source": "Arena 官方榜单",
+            "sourceDate": "2026-12-13",
+            "url": "https://arena.ai/leaderboard/agent"
+          },
+          {
+            "title": "GitHub Copilot 可以在脚本里快速做分类和打分",
+            "summary": "GitHub Copilot 的 Decision Models 进入公开预览。各 Copilot 套餐都可通过命令行或 SDK 使用，传入一段内容，让它回答结构化的是否题、选择题或评分题；普通聊天的模型菜单里看不到。",
+            "source": "GitHub 官方更新日志",
+            "sourceDate": "2026-12-13",
+            "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "editions": [
       {
