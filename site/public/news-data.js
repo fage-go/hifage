@@ -3,6 +3,33 @@ export const newsDays =
 // NEWS_DATA_START
 [
   {
+    "date": "2026-12-14",
+    "editions": [
+      {
+        "id": "daily",
+        "title": "发哥日报",
+        "time": "09:30",
+        "sample": false,
+        "items": [
+          {
+            "title": "Tibo 澄清 Astra 的 3 倍额度：Plus 的 5 小时上限没涨",
+            "summary": "Tibo 说明，GPT‑6.3 Astra 在 Plus 上增加的是 Work／Codex 的周额度，5 小时上限不变；Pro 100、200、500 目前没有 5 小时上限，但仍有套餐额度。他也澄清，3 倍不只适用于低、中推理档。官方比较的是同档订阅在 Standard 速度下的内含用量。",
+            "source": "Tibo 原帖及 OpenAI 帮助中心",
+            "sourceDate": "2026-12-14",
+            "url": "https://x.com/thsottiaux/status/2132177882277662828"
+          },
+          {
+            "title": "ACE Music 本地作曲工具更新，可以用一首歌的转录乐谱做翻唱",
+            "summary": "ACE Music V1 Flash v0.1.2 新增从上传歌曲的转录乐谱生成翻唱。桌面版提供 Apple 芯片 Mac、Windows x64 和 Linux x86‑64 安装包。项目给出的参考配置包括约 13 GB 磁盘和 8 GB 显存的 GPU 模式；模型权重有单独的社区许可。",
+            "source": "ACE Music 项目发布记录",
+            "sourceDate": "2026-12-13",
+            "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/tag/v0.1.2"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-13",
     "editions": [
       {
