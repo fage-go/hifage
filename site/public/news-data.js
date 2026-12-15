@@ -3,6 +3,47 @@ export const newsDays =
 // NEWS_DATA_START
 [
   {
+    "date": "2026-12-15",
+    "editions": [
+      {
+        "id": "daily",
+        "title": "发哥日报",
+        "time": "09:30",
+        "sample": false,
+        "items": [
+          {
+            "title": "ChatGPT 合并聊天和工作，普通问答不必动用 Codex 额度",
+            "summary": "继小范围试推后，统一界面从 Pro 扩推，Plus 和 Business 随后跟进。合并后的 Instant 文本可搜网页、问文件和跑 Python，不扣共享额度；切到更高推理、生成图片或主动用深度研究则可能扣。想避免自动升档，可在设置的「常规」关闭 Higher Intelligence。",
+            "source": "OpenAI 帮助中心及 Tibo 发布帖",
+            "sourceDate": "2026-12-15",
+            "url": "https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt"
+          },
+          {
+            "title": "ChatGPT 新增 Skydive，可以边听你说话边操作 Mac",
+            "summary": "Skydive 能看屏幕、点击和打字，你可随时打断或纠正。最新版 Mac 客户端逐步向符合地区条件的 Pro 和 Business Premium 用户开放，入口在头像旁。它和 Codex 共用额度，开着麦克风在后台听也计用量。",
+            "source": "OpenAI 官方发布",
+            "sourceDate": "2026-12-15",
+            "url": "https://openai.com/index/meet-skydive/"
+          },
+          {
+            "title": "Google 给 Gemini 加了 Agent 页，可以接着同一段对话办事",
+            "summary": "它可以在一段对话里查 Gmail、协调日程或处理网页上的待办。新 Agent 页免费先在美国、加拿大、澳大利亚和韩国推出；Gemini Live 的新任务能力是另一项更新，开放范围不同。",
+            "source": "Google 官方博客",
+            "sourceDate": "2026-12-15",
+            "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+          },
+          {
+            "title": "Claude 能按你的要求做手机桌面小组件",
+            "summary": "升级 Claude App 后，可在对话里让它做一个显示下场会议笔记或倒计时的小组件，授权后还可从连接的应用更新。现为 Pro、Max、Ultra 测试功能，支持 iOS/iPadOS 26.4 和 Android 12 或更新版本；小组件里调用 Claude 也计用量。",
+            "source": "Anthropic 官方更新日志",
+            "sourceDate": "2026-12-15",
+            "url": "https://claude.com/changelog/home-screen-widgets-from-claude"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "editions": [
       {
