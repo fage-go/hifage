@@ -3,6 +3,40 @@ export const newsDays =
 // NEWS_DATA_START
 [
   {
+    "date": "2026-12-16",
+    "editions": [
+      {
+        "id": "daily",
+        "title": "发哥日报",
+        "time": "09:30",
+        "sample": false,
+        "items": [
+          {
+            "title": "Codex 升到 0.178.0，旧会话为什么还是 Sol？",
+            "summary": "Codex CLI 正式版 0.178.0 已发布。符合条件且没配置默认模型的账号，新会话默认用 GPT‑6.3 Astra；用 codex exec resume 或 fork 续跑仍保留原模型、服务商和推理档位，除非主动覆盖。支持的终端会话可用 Tab 中途调整任务方向。",
+            "source": "OpenAI / GitHub",
+            "sourceDate": "2026-12-16",
+            "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0"
+          },
+          {
+            "title": "腾讯混元 3D 上了 Flash 版，可以用图片生成模型",
+            "summary": "腾讯云 TokenHub 发布 Hy3D 3.6 flash 调用指南，可从文字或图片创建 3D 生成任务并取回模型文件。这是开发者 API，不是免费在线建模工具。",
+            "source": "腾讯云 TokenHub",
+            "sourceDate": "2026-12-15",
+            "url": "https://cloud.tencent.com/document/product/1823/142355"
+          },
+          {
+            "title": "Gemini Decision 2 让程序直接给视频、图片和 PDF 打分",
+            "summary": "Google 推出 Gemini Decision 2，可对同一份文字、图片、音视频或 PDF 直接返回选项分数，不写解释。Google AI Studio 有免费试做额度；API 公布的输入单价为每百万 token 0.10 美元，无输出 token 费用。",
+            "source": "Google 官方博客",
+            "sourceDate": "2026-12-16",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-15",
     "editions": [
       {
