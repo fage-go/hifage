@@ -28,6 +28,7 @@ h1{margin:3px 0 0;font-size:48px;line-height:1.15;letter-spacing:-2px}
 .release-downloads{display:grid;gap:10px}.release-file{position:relative}
 .release-file>a{display:flex;align-items:center;width:calc(100% - 62px);padding:10px 12px;border:1px solid #d8c5aa;border-radius:9px;background:#f6eddf;color:#493b28;text-decoration:none;font-weight:600;font-size:15px;overflow-wrap:anywhere;min-height:48px}
 .project-release[data-transfer=magicnotice] .release-file:first-child>a{background:#dd7a45;border-color:#c36a39;color:#30200f}
+.release-filename{display:block;margin:5px 0 4px;color:#67553e;font:13px/1.45 system-ui,sans-serif;overflow-wrap:anywhere}
 .release-file>a:hover{filter:brightness(.96)}
 .release-file summary{position:absolute;top:0;right:0;display:grid;place-items:center;list-style:none;cursor:pointer;font-size:14px;font-weight:550;color:#6e583d;min-height:48px;width:54px;border-radius:7px;text-underline-offset:3px}
 .release-file summary::-webkit-details-marker{display:none}
