@@ -25,7 +25,11 @@ function validateV2(info, repo) {
     // Do not normalize a suspicious URL or consume originalUrl, even as a fallback.
     if (entry.downloadUrl !== url) throw new Error('Invalid download URL');
     seen.add(String(id));
-    return {label: typeof entry.label === 'string' && entry.label.trim() ? entry.label.trim() : entry.name, url};
+    const label = typeof entry.label === 'string' && entry.label.trim() ? entry.label.trim() : entry.name;
+    if (info.repo === 'fage-go/magicnotice' && /^[A-Za-z0-9][A-Za-z0-9._-]{0,190}\.apk$/i.test(entry.name)) {
+      return {label, url, filename: entry.name};
+    }
+    return {label, url};
   });
   return {name: info.name.trim(), tag: info.tag, publishedAt: info.publishedAt, checkedAt: info.checkedAt,
     prerelease: info.prerelease, stale: info.stale, downloads};
@@ -57,12 +61,15 @@ export async function fetchTransferRelease(project, options) {
     const match = typeof entry?.path === 'string' && entry.path.startsWith(stem) &&
       /^cicada_(zh|en)_release_v([0-9]+)-signed\.apk$/.exec(entry.path.slice(stem.length));
     if (!match || files.has(match[1])) throw new Error('Invalid download pair');
-    files.set(match[1], {version: match[2], url: downloadOrigin + entry.path});
+    files.set(match[1], {version: match[2], filename: match[0], url: downloadOrigin + entry.path});
   }
   if (files.get('zh')?.version !== files.get('en')?.version) throw new Error('Invalid download version');
   return {name: info.name.trim(), tag: info.tag, publishedAt: info.publishedAt,
     prerelease: info.prerelease === true, stale: info.stale === true, source: 'legacy',
-    downloads: [{label: '下载中文版 APK', url: files.get('zh').url}, {label: '下载英文版 APK', url: files.get('en').url}]};
+    downloads: ['zh', 'en'].map(lang => {
+      const {url, filename} = files.get(lang);
+      return {label: lang === 'zh' ? '下载中文版 APK' : '下载英文版 APK', url, filename};
+    })};
 }
 
 export async function fetchProjectRelease(repo, transfer, options) {
@@ -134,7 +141,15 @@ function fileControl(download, makeQr, isCurrent) {
     }
   });
   disclosure.append(toggle, qrStatus);
-  item.append(a, disclosure);
+  item.append(a);
+  if (download.filename && download.filename !== download.label) {
+    const caption = document.createElement('small');
+    caption.className = 'release-filename';
+    caption.textContent = download.filename;
+    a.setAttribute('aria-description', download.filename);
+    item.append(caption);
+  }
+  item.append(disclosure);
   return item;
 }
 
