@@ -3,6 +3,40 @@ export const newsDays =
 // NEWS_DATA_START
 [
   {
+    "date": "2026-12-17",
+    "editions": [
+      {
+        "id": "daily",
+        "title": "发哥日报",
+        "time": "09:30",
+        "sample": false,
+        "items": [
+          {
+            "title": "Gemini 开始边听边看边说，演示方案时能随时打断",
+            "summary": "Google 发布 Gemini Live 1 和 Live Duplex 1。Duplex 在说话时仍能接收语音和画面，双方都能插话，当前主要针对英语，在 Google AI Studio 提供体验。手机 Gemini Live 这次上线的是 Live 1，不是 Duplex。",
+            "source": "Google 官方博客",
+            "sourceDate": "2026-12-17",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+          },
+          {
+            "title": "Seedance 2.6 发布，重点是让 AI 视频更听得懂运镜指令",
+            "summary": "火山引擎在 FORCE 大会上发布 Seedance 2.6，宣布旗舰版和 Flash 版，重点改进对导演指令的理解和运镜表现。配套 API 当时只确认将于近期上线，不等于所有创作者入口已经开放。",
+            "source": "火山引擎 FORCE 大会（新华网现场报道）",
+            "sourceDate": "2026-12-16",
+            "url": "https://www2.xinhuanet.com/tech/20261216/7e9247ce38114fc1bdc0d2569e20eefe/c.html"
+          },
+          {
+            "title": "Claude 在 Word 里改文档，改过的地方可以逐条审批",
+            "summary": "Claude for Word 增强修订模式，把 AI 提议的改动列在同一处，每一条可以接受或拒绝。新版编辑和修订适用于 Pro、Max、Team 和 Enterprise 的 Word 插件。",
+            "source": "Anthropic 官方更新日志",
+            "sourceDate": "2026-12-17",
+            "url": "https://claude.com/changelog/claude-for-word-redlining"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "editions": [
       {
