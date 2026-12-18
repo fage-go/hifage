@@ -3,6 +3,47 @@ export const newsDays =
 // NEWS_DATA_START
 [
   {
+    "date": "2026-12-18",
+    "editions": [
+      {
+        "id": "daily",
+        "title": "发哥日报",
+        "time": "09:30",
+        "sample": false,
+        "items": [
+          {
+            "title": "Claude 能在邮件和聊天框里听写，免费版也能试",
+            "summary": "Claude 桌面端推出 Quick Write 测试版。打开设置启用后，在邮件、文档或聊天框里按住快捷键说话，文字直接落在光标处，也能让 Claude 起草或润色。支持 Mac、Windows 和 Linux（X11），面向 Free、Pro、Max、Ultra，暂未开放给 Team、Enterprise。",
+            "source": "Anthropic 官方公告",
+            "sourceDate": "2026-12-18",
+            "url": "https://claude.com/resources/articles/talk-instead-of-type"
+          },
+          {
+            "title": "Inkling Interaction 开放试玩，边和你聊天边做事",
+            "summary": "Thinking Machines Lab 开放 Inkling Interaction 在线试玩。它可以持续接收语音和画面，在对话不中断时把搜索等任务交给后台处理。试玩目前面向美国，开发者 API 只向部分设计伙伴开放，其他人可加入候补名单。",
+            "source": "Thinking Machines Lab 官方公告",
+            "sourceDate": "2026-12-18",
+            "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+          },
+          {
+            "title": "Perplexity 推出编程助手，Mac 和命令行先能用",
+            "summary": "Perplexity for Engineering 可以用不同模型规划、编写和审查代码，并选择在本机、远程机器或云端运行。首批提供 Mac 客户端和 macOS／Linux 命令行，面向 Pro、Max 及符合条件的自助企业用户；浏览器和 Windows 还没开放。",
+            "source": "Perplexity 官方公告",
+            "sourceDate": "2026-12-18",
+            "url": "https://www.perplexity.ai/zh/hub/blog/introducing-perplexity-for-engineering"
+          },
+          {
+            "title": "ChatGPT 团队插件可统一登录，不用每人再连一遍",
+            "summary": "OpenAI 向符合条件的 Business 和 Enterprise 工作区测试插件托管授权。管理员配置后，成员用支持的插件不必另登一次服务；原服务里的文件权限不变。个人 Pro 不在这次范围内。",
+            "source": "OpenAI 帮助中心",
+            "sourceDate": "2026-12-18",
+            "url": "https://help.openai.com/en/articles/20001751-managed-authorization-for-chatgpt-plugins"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-17",
     "editions": [
       {
