@@ -3,6 +3,40 @@ export const newsDays =
 // NEWS_DATA_START
 [
   {
+    "date": "2026-12-19",
+    "editions": [
+      {
+        "id": "daily",
+        "title": "发哥日报",
+        "time": "09:30",
+        "sample": false,
+        "items": [
+          {
+            "title": "ChatGPT 手机语音升级，可以边看你的屏幕边回答",
+            "summary": "OpenAI 开始推送 GPT‑Live‑1.2。在 iOS 或 Android 的 ChatGPT 语音对话中，Plus、Pro、Business 和 Enterprise 用户可共享摄像头或手机屏幕；模型说话时也会继续看和听。Free、Go 这次升级的是纯语音版。",
+            "source": "OpenAI 官方公告",
+            "sourceDate": "2026-12-19",
+            "url": "https://openai.com/zh-Hans-CN/index/introducing-gpt-live-1-2/"
+          },
+          {
+            "title": "Google 发布 Gemini Helium，免费用户也有机会用到",
+            "summary": "Helium 面向高频、多步骤任务，开始推送到 Gemini 应用，并成为新版 Gemini 智能体的默认模型。免费用户由应用按任务自动选用；Google 搜索 AI Mode 里的 Helium 面向 Google AI Pro 和 Ultra。开发者可在 AI Studio 或 Gemini API 使用。",
+            "source": "Google 官方博客",
+            "sourceDate": "2026-12-19",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+          },
+          {
+            "title": "Claude Code 正式支持从 MCP 服务加载技能",
+            "summary": "Claude Code 2.1.353 将由 MCP 服务提供的技能转为正式可用，也修复了续跑会话时部分回退和分支切换问题。使用 CLI 的团队可以把已有工作流程随服务分发，不用让每个人各自拷贝一份。",
+            "source": "Anthropic 官方发布记录",
+            "sourceDate": "2026-12-19",
+            "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "editions": [
       {
