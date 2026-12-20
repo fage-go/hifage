@@ -3,6 +3,33 @@ export const newsDays =
 // NEWS_DATA_START
 [
   {
+    "date": "2026-12-20",
+    "editions": [
+      {
+        "id": "daily",
+        "title": "发哥日报",
+        "time": "09:30",
+        "sample": false,
+        "items": [
+          {
+            "title": "Tibo 确认 Codex 额度重置，先看自己的用量页",
+            "summary": "北京时间 12 月 20 日 06:21，OpenAI 的 Tibo 发帖称 Codex 额度回到 100%。发帖早于此前预告的最迟 08:00；原帖未列出适用套餐、账号或额度窗口，个人状态以 Codex 用量页为准。",
+            "source": "Tibo（OpenAI）",
+            "sourceDate": "2026-12-20",
+            "url": "https://x.com/thsottiaux/status/2134413765903069224"
+          },
+          {
+            "title": "Ollama 支持 Meta 新模型，可在本地读截图",
+            "summary": "Ollama 0.40.25 加入 Muse Glimmer 1.5，模型页标注支持文字和图片，默认包约 19 GB，建议用 32 GB 内存的 Mac 或 24 GB 显存的 GPU。这里说的是 Ollama 的图片输入，不等于能直接把视频拖进去分析。",
+            "source": "Ollama",
+            "sourceDate": "2026-12-19",
+            "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "editions": [
       {
