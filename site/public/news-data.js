@@ -3,6 +3,33 @@ export const newsDays =
 // NEWS_DATA_START
 [
   {
+    "date": "2026-12-21",
+    "editions": [
+      {
+        "id": "daily",
+        "title": "发哥日报",
+        "time": "09:30",
+        "sample": false,
+        "items": [
+          {
+            "title": "HyperFrames 修好 iPhone 预览逐帧时的黑屏",
+            "summary": "HyperFrames 0.10.56 让 iOS 预览在前后逐帧时保留画面，播完也会停在末帧；启用运动模糊时，移动的内嵌 SVG 图形现在也会应用该效果。前一版 0.10.55 同日补了拖动进度或切应用后暂停画面消失的问题。这是 HyperFrames 播放器更新，不是 iOS 系统升级。",
+            "source": "HyperFrames 官方发布记录",
+            "sourceDate": "2026-12-20",
+            "url": "https://github.com/heygen-com/hyperframes/releases/tag/v0.10.56"
+          },
+          {
+            "title": "OpenCode 可以在网页和远程会话里用图形插件",
+            "summary": "OpenCode 2.6.6 把实验性图形插件扩展到网页版，以及桌面端连接的远程服务器，插件按服务器隔离。桌面端的媒体面板也改成滚动加载，长会话找截图或素材不用一页页翻。插件功能仍是实验性的。",
+            "source": "OpenCode 官方发布记录",
+            "sourceDate": "2026-12-20",
+            "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.6"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "editions": [
       {
