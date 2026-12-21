@@ -112,3 +112,24 @@ databases.clear();sessions.clear();
 const seeded=await latest();assert.equal(seeded.tag,BOOTSTRAP[repo].tag);
 assert.equal(seeded.stale,true);assert.equal(github,before,'bootstrapped read never calls GitHub');
 console.log('PASS real SQLite storage across object restarts; canonical no-store reads on two edge instances; Cron-only coalesced refresh; atomic promote; failed/partial/equal/older/changed-ID candidates preserve last-good; no TTL; seed does not overwrite; exact old tag, Range and v1 preserved');
+
+// Promote a historical signed release before introducing a version-only successor.
+run=async()=>Response.json([first]);
+await cron();
+assert.equal((await latest()).tag,goodTag);
+clock+=15*60*1000;
+const cleanTag='v1.8.6';
+const clean=release(cleanTag,clock-1000,501,'MagicNotice 1.8.6');
+run=async()=>Response.json([first,newer,clean,release('v1.8.7-rc',clock-500,601),
+ {...release('v1.8.8',clock-100,701),assets:[]}]);
+await cron();
+assert.equal((await latest()).tag,cleanTag);
+const compat=await(await get(edgeA,'/v1/projects/magicnotice/latest')).json();
+assert.equal(compat.tag,cleanTag);
+for(let i=0;i<2;i++){
+ assert.equal(await(await get(edgeA,compat.downloads[i].path)).text(),'ABCD');
+ assert.equal(await(await get(edgeA,assetPath(repo,cleanTag,501+i))).text(),'ABCD');
+}
+assert.equal(await(await get(edgeA,fixtureAsset)).text(),'ABCD');
+assert.equal(await(await get(edgeA,'/v1/projects/magicnotice/assets/'+goodTag+'/'+first.assets[0].name)).text(),'ABCD');
+console.log('PASS clean release and legacy tag coexist across durable catalog, v1 and v2 APK downloads');

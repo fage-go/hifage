@@ -19,3 +19,10 @@ assert.equal(other.downloads[0].downloadUrl,'https://download.hifage.com/v2/asse
 const seed=JSON.parse(readFileSync(new URL('../public/release-catalog/fage-go/magicnotice.json',import.meta.url),'utf8'));
 assert(verifyCatalog(repo,'magicnotice-signed',seed));
 console.log('PASS release catalog seed, generic asset metadata, exact relay and original URL, release completeness');
+
+const releaseWithTag=(nextTag,published_at)=>({...row,published_at,tag_name:nextTag,
+ assets:row.assets.map(x=>({...x,browser_download_url:x.browser_download_url.replace('/'+tag+'/','/'+nextTag+'/')}))});
+const clean=releaseWithTag('v1.8.6','2026-11-19T06:00:00Z');
+const candidate=makeCatalog(repo,'magicnotice-signed',[row,clean,releaseWithTag('v1.8.7-rc','2026-11-20T06:00:00Z')]);
+assert.equal(candidate.tag,'v1.8.6');
+assert.equal(verifyCatalog(repo,'magicnotice-signed',candidate).downloads.length,2);

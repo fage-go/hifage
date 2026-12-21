@@ -10,7 +10,7 @@ export function trustedRedirect(url,original){try{const u=new URL(url);return u.
 const ORIGIN='https://hifage.com', HOST='https://download.hifage.com', PREFIX='/v1/projects/magicnotice';
 const FRESH=900, STALE=7*86400;
 export const REPOS=Object.freeze({'fage-go/magicnotice':{policy:'magicnotice-signed'}});
-const cors={'Access-Control-Allow-Origin':ORIGIN,'Access-Control-Allow-Methods':'GET, HEAD, OPTIONS','Access-Control-Allow-Headers':'Range, If-Range','Access-Control-Expose-Headers':'Content-Length, Content-Range, Accept-Ranges, ETag, Last-Modified','Vary':'Origin','X-Content-Type-Options':'nosniff'};
+const cors={'Access-Control-Allow-Origin':ORIGIN,'Access-Control-Allow-Methods':'GET, HEAD, OPTIONS','Access-Control-Allow-Headers':'Range, If-Range','Access-Control-Expose-Headers':'Content-Length, Content-Range, Accept-Ranges, ETag, Last-Modified','Vary':'Origin','X-Content-Type-Options':'nosniff','X-HiFage-Release-Tags':'legacy-and-semver'};
 function error(status,code){return new Response(null,{status,headers:{...cors,'Cache-Control':'no-store',...(code?{'X-HiFage-Diagnostic':code}:{})}});}
 function failure(code){const e=new Error(code);e.code=code;return e;}
 export function normalizeRepo(input){
@@ -23,6 +23,7 @@ export function normalizeRepo(input){
 function allowed(repo,repos){return repo&&Object.hasOwn(repos,repo);}
 function validTag(s){return typeof s==='string'&&s.length>0&&s.length<=180&&!/[\\\x00-\x20\x7f?#]/.test(s)&&!s.split('/').some(p=>p==='.'||p==='..'||!p);}
 function validName(s){return typeof s==='string'&&s.length>0&&s.length<=240&&!/[\\/\x00-\x1f\x7f]/.test(s)&&s!=='.'&&s!=='..';}
+function validMagicNoticeTag(tag){return typeof tag==='string'&&tag.length<=180&&/^(?:signed-[A-Za-z0-9_-]{1,80}|v(?:0|[1-9][0-9]*)\.(?:0|[1-9][0-9]*)\.(?:0|[1-9][0-9]*))$(?![\s\S])/.test(tag);}
 export function assetPath(repo,tag,id){return '/v2/assets/'+repo+'/'+encodeURIComponent(tag)+'/'+id;}
 export function parseRoute(input,repos=REPOS){
  let u;try{u=new URL(input);}catch{return null;}
@@ -32,7 +33,7 @@ export function parseRoute(input,repos=REPOS){
  const skillZip=skillZipName(u.pathname);
  if(skillZip)return {v:2,kind:'skill',file:skillZip};
  if(u.pathname===PREFIX+'/latest')return {v:1,kind:'latest',repo:'fage-go/magicnotice'};
- if(u.pathname.startsWith(PREFIX+'/assets/')){const p=u.pathname.slice((PREFIX+'/assets/').length).split('/');if(p.length===2&&/^signed-[A-Za-z0-9_-]{1,80}$/.test(p[0])&&/^cicada_(zh|en)_release_v[0-9]{1,12}-signed\.apk$/.test(p[1]))return{v:1,kind:'asset',repo:'fage-go/magicnotice',tag:p[0],file:p[1]};return null;}
+ if(u.pathname.startsWith(PREFIX+'/assets/')){const p=u.pathname.slice((PREFIX+'/assets/').length).split('/');if(p.length===2&&validMagicNoticeTag(p[0])&&/^cicada_(zh|en)_release_v[0-9]{1,12}-signed\.apk$/.test(p[1]))return{v:1,kind:'asset',repo:'fage-go/magicnotice',tag:p[0],file:p[1]};return null;}
  const p=u.pathname.split('/');if(p.length!==7||p[1]!=='v2'||p[2]!=='assets')return null;
  const repo=normalizeRepo(p[3]+'/'+p[4]);let tag;try{tag=decodeURIComponent(p[5]);}catch{return null;}
  if(!allowed(repo,repos)||!validTag(tag)||encodeURIComponent(tag)!==p[5]||!/^\d{1,16}$/.test(p[6])||!Number.isSafeInteger(Number(p[6]))||Number(p[6])<=0||String(Number(p[6]))!==p[6])return null;
@@ -42,7 +43,7 @@ function original(repo,tag,name){return 'https://github.com/'+repo+'/releases/do
 function validAsset(a,repo,tag){return a&&Number.isSafeInteger(a.id)&&a.id>0&&Number.isSafeInteger(a.size)&&a.size>0&&validName(a.name)&&typeof a.originalUrl==='string'&&a.originalUrl===original(repo,tag,a.name)&&typeof a.label==='string'&&a.label.length<=300;}
 function enforcePolicy(downloads,policy,tag){
  if(policy!=='magicnotice-signed')return downloads;
- if(!/^signed-[A-Za-z0-9_-]{1,80}$/.test(tag))return [];
+ if(!validMagicNoticeTag(tag))return [];
  const zh=downloads.find(a=>/^cicada_zh_release_v[0-9]{1,12}-signed\.apk$/.test(a.name));
  if(!zh)return [];const en=downloads.find(a=>a.name===zh.name.replace('cicada_zh_','cicada_en_'));
  return en?[{...zh,label:'下载中文版 APK'},{...en,label:'Download English APK'}]:[];

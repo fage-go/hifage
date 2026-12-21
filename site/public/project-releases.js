@@ -53,7 +53,7 @@ export async function fetchTransferRelease(project, options) {
   const info = await readManifest(downloadOrigin + '/v1/projects/' + project + '/latest', options);
   if (info === null) return null;
   if (typeof info.name !== 'string' || !info.name.trim() || typeof info.tag !== 'string' ||
-      !/^signed-[A-Za-z0-9._-]+$/.test(info.tag) || !validDate(info.publishedAt) ||
+      !/^(?:signed-[A-Za-z0-9._-]+|v(?:0|[1-9][0-9]*)\.(?:0|[1-9][0-9]*)\.(?:0|[1-9][0-9]*))$(?![\s\S])/.test(info.tag) || !validDate(info.publishedAt) ||
       !Array.isArray(info.downloads) || info.downloads.length !== 2) throw new Error('Invalid legacy manifest');
   const stem = '/v1/projects/' + project + '/assets/' + info.tag + '/';
   const files = new Map();

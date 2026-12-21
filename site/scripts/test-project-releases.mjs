@@ -63,6 +63,9 @@ assert.equal(await fetchProjectRelease(other, undefined, {fetcher: async url => 
   assert.equal(url, endpoint(other));
   return err(404);
 }}), null);
+const newTag='v1.8.6';
+const cleanLegacy={...legacy,tag:newTag,downloads:legacy.downloads.map(x=>({path:x.path.replace('/'+legacyTag+'/','/'+newTag+'/')}))};
+assert.equal((await fetchTransferRelease('magicnotice',{fetcher:async()=>ok(cleanLegacy)})).tag,newTag);
 await assert.rejects(fetchTransferRelease('magicnotice', {fetcher: async () => ok({...legacy, downloads: [{path: '//evil.invalid/file.apk'}, legacy.downloads[0]]})}));
 
 class El {

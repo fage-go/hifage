@@ -22,7 +22,7 @@ function normalize(repo,release,checkedAt,policy){
  const tag=release.tag_name;
  let assets=release.assets.filter(a=>safeAsset(a,repo,tag)&&Number.isSafeInteger(a.id)&&a.id>0&&Number.isSafeInteger(a.size));
  if(policy==='magicnotice-signed'){
-  if(!/^signed-[A-Za-z0-9_-]{1,80}$/.test(tag))return null;
+  if(!/^(?:signed-[A-Za-z0-9_-]{1,80}|v(?:0|[1-9][0-9]*)\.(?:0|[1-9][0-9]*)\.(?:0|[1-9][0-9]*))$(?![\s\S])/.test(tag))return null;
   const zh=assets.find(a=>/^cicada_zh_release_v[0-9]{1,12}-signed\.apk$/.test(a.name)&&assets.some(b=>b.name===a.name.replace('cicada_zh_','cicada_en_')));
   const en=zh&&assets.find(a=>a.name===zh.name.replace('cicada_zh_','cicada_en_'));
   if(!zh||!en)return null;
