@@ -3,6 +3,47 @@ export const newsDays =
 // NEWS_DATA_START
 [
   {
+    "date": "2026-12-22",
+    "editions": [
+      {
+        "id": "daily",
+        "title": "发哥日报",
+        "time": "09:30",
+        "sample": false,
+        "items": [
+          {
+            "title": "Claude 5.6 双模型上线，免费版默认用 Sonnet 5.6",
+            "summary": "Anthropic 同时发布 Opus 5.6 和 Sonnet 5.6。两个模型均提供给 Claude 付费用户；免费版默认切到 Sonnet 5.6。两款 API 的每 token 价格都与各自的 5.5 前代相同。",
+            "source": "Anthropic 官方发布",
+            "sourceDate": "2026-12-22",
+            "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+          },
+          {
+            "title": "Claude 部分付费老用户的假期用量最高翻倍",
+            "summary": "符合条件的 Pro、Max、Ultra、Team 和按席位计费的 Enterprise，到北京时间 1 月 4 日 08:00 最多获得两倍用量。自动享受的账号或组织需在北京时间 12 月 22 日 02:00 前创建，不是所有用户都有。",
+            "source": "Claude 开发者团队公告",
+            "sourceDate": "2026-12-22",
+            "url": "https://x.com/ClaudeDevs/status/2135099285721289000"
+          },
+          {
+            "title": "OpenAI 发布邀请制 GPT‑Ada，附两个可试玩的 3D 游戏原型",
+            "summary": "GPT‑Ada 是 Voyager 首个模型，只向获邀合作方开放，不是普通 ChatGPT 或 Codex 订阅的新选项。OpenAI 同时公开了两款可下载的 Mac 和 Windows 游戏研究预览，其中一个由团队和片方把《CRITTERZ》的角色和岛屿做成可探索的 3D 原型。",
+            "source": "OpenAI Voyager 官方发布",
+            "sourceDate": "2026-12-21",
+            "url": "https://openai.com/index/voyager/"
+          },
+          {
+            "title": "Liquid AI 给手机端小模型推出推理加速方案",
+            "summary": "Liquid AI 在 Galaxy S26 Ultra 上用 4 位版 LFM3‑1.7B 测试 DFlash2，文本解码从每秒 40 个 token 提到 178 个。这是特定设备、模型和推理实现的实验结果，不是现有手机应用打开就能快 4.5 倍。",
+            "source": "Liquid AI 技术博客",
+            "sourceDate": "2026-12-22",
+            "url": "https://www.liquid.ai/blog/lfm3-dflash2"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "editions": [
       {
