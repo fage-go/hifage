@@ -3,6 +3,54 @@ export const newsDays =
 // NEWS_DATA_START
 [
   {
+    "date": "2026-12-23",
+    "editions": [
+      {
+        "id": "daily",
+        "title": "发哥日报",
+        "time": "09:30",
+        "sample": false,
+        "items": [
+          {
+            "title": "Kimi 推出首款 Flash 模型，支持图片和视频输入",
+            "summary": "Kimi K3.2 Flash 面向日常高频任务，支持约 100 万 token 上下文及原生图像、视频输入。已向 Kimi 网页、手机 App、Work 和 Code 推送，API 与模型权重计划未来数周开放；复杂任务仍可选择 K3.1 Pro。",
+            "source": "月之暗面官方博客",
+            "sourceDate": "2026-12-22",
+            "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+          },
+          {
+            "title": "国产音乐模型 Mureka V9.6 更新，人声盲测登顶",
+            "summary": "昆仑万维发布新一代音乐生成模型，先规划曲式、和声与配器再生成声音，重点改善小众曲风和反复生成的同质化。Artificial Analysis 当期人声榜中位列第一，但这是样本偏好评测，不代表所有歌曲都优于其他模型。",
+            "source": "昆仑万维官方发布（36氪）",
+            "sourceDate": "2026-12-22",
+            "url": "https://eu.36kr.com/zh/p/4122820743237636"
+          },
+          {
+            "title": "Claude 的不同项目可以互相发消息了",
+            "summary": "Claude 项目间通信进入 Beta，面向 Pro、Max、Ultra。一个项目可向另一个项目提问，首次通信时用户选择仅允许一次或始终允许，也可以在项目设置中关闭。",
+            "source": "Claude 官方更新日志",
+            "sourceDate": "2026-12-23",
+            "url": "https://claude.com/changelog/projects-can-message-each-other"
+          },
+          {
+            "title": "ChatGPT 金融服务版升级，Office 插件共享会话历史",
+            "summary": "OpenAI 为面向金融机构的 ChatGPT 产品引入 GPT-6.3 Astra，并更新 Excel、Word、PowerPoint 插件以共享 ChatGPT 历史；新增金融数据与研究工具。该公告针对金融服务产品，不代表个人普通订阅自动获得全部数据权限。",
+            "source": "OpenAI 官方发布",
+            "sourceDate": "2026-12-23",
+            "url": "https://openai.com/index/chatgpt-financial-services-updates/"
+          },
+          {
+            "title": "OpenCode 支持导出完整会话，并在文件面板预览 HTML",
+            "summary": "OpenCode 2.6.7 的桌面端和 Web 端可导出完整会话为 Markdown 或 JSON；桌面文件面板支持直接预览带 CSS、JS 的本地 HTML。另将 Persistent 模式扩展到支持该能力的 Responses API 模型。",
+            "source": "OpenCode 官方发布记录",
+            "sourceDate": "2026-12-22",
+            "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.7"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "editions": [
       {
