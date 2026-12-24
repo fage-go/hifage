@@ -3,6 +3,47 @@ export const newsDays =
 // NEWS_DATA_START
 [
   {
+    "date": "2026-12-24",
+    "editions": [
+      {
+        "id": "daily",
+        "title": "发哥日报",
+        "time": "09:30",
+        "sample": false,
+        "items": [
+          {
+            "title": "ChatGPT 和 Codex 能生成并混合声音了",
+            "summary": "声音生成开始向全球付费用户的网页和桌面端推送，可为视频、动画或游戏生成音效、环境音、器乐配乐和合成人声，并调整音量与时机。ChatGPT 需启用较高推理模式；不支持歌曲演唱、声音克隆、音频输入，暂未开放 API。",
+            "source": "OpenAI 帮助中心",
+            "sourceDate": "2026-12-24",
+            "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex"
+          },
+          {
+            "title": "GPT-Ada 新演示：从可编辑的 3D 世界拍动画",
+            "summary": "OpenAI 发布人类与 GPT-Ada 合作制作的动画研究展示：角色、材质、镜头、光照及动作可以独立修改，还展示了同一条围巾在风力作用下飞到山羊角上的连续布料模拟。可在官网查看演示；Ada 本身仍限 Voyager 获邀合作方。",
+            "source": "OpenAI 官方研究展示",
+            "sourceDate": "2026-12-24",
+            "url": "https://openai.com/index/animating-worlds/"
+          },
+          {
+            "title": "Claude 手机小组件可以按偏好调整样式与设置",
+            "summary": "Claude 官方今晨介绍小组件的新功能：用 Opus 5.6 描述喜欢的风格，调整天气城市、摄氏或华氏温度等设置。此前已经加入 iPhone 锁屏、控制中心与操作按钮支持。需更新 App，现阶段为 Pro、Max、Ultra 测试功能。",
+            "source": "Claude 官方产品公告",
+            "sourceDate": "2026-12-24",
+            "url": "https://x.com/claudeai/status/2135828725987987575"
+          },
+          {
+            "title": "英伟达 NOCA 开源电脑操作工具扩展国产模型支持",
+            "summary": "NOCA v0.0.2 增加针对部分 Qwen、DeepSeek、Kimi、GLM 等模型的兼容设置，包括工具参数与截图坐标，并加入 Codex 的 Docker 执行环境。它是供开发者研究与测试电脑操作智能体的框架，需要另备模型服务和隔离目标环境。",
+            "source": "NVIDIA 官方 GitHub 发布",
+            "sourceDate": "2026-12-23",
+            "url": "https://github.com/NVIDIA/NOCA/releases/tag/v0.0.2"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "editions": [
       {
