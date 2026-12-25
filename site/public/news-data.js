@@ -3,6 +3,47 @@ export const newsDays =
 // NEWS_DATA_START
 [
   {
+    "date": "2026-12-25",
+    "editions": [
+      {
+        "id": "daily",
+        "title": "发哥日报",
+        "time": "09:30",
+        "sample": false,
+        "items": [
+          {
+            "title": "谷歌送圣诞额外额度，Antigravity 原定每周刷新不变",
+            "summary": "Antigravity 负责人 Varun Mohan 今晨宣布重置 Antigravity 内的 Gemini 额度，新的机制不会延后原定每周刷新时间。具体套餐和账号到账情况未逐一说明；打开 Antigravity 的用量面板核对即可。",
+            "source": "Google Antigravity 负责人 X",
+            "sourceDate": "2026-12-25",
+            "url": "https://x.com/_mohansolo/status/2136233307503525904"
+          },
+          {
+            "title": "腾讯发布 Hy4.1 flash，开放模型权重并保持低价",
+            "summary": "腾讯混元发布新版本，针对办公文档、前端代码和电脑操作优化，支持约 100 万 token 上下文及图文输入。开放 BF16 和 INT4 权重，官方 API 报价为每百万输入 0.07 美元、输出 0.281 美元；本地部署仍需相应硬件。",
+            "source": "腾讯混元官方发布",
+            "sourceDate": "2026-12-24",
+            "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash"
+          },
+          {
+            "title": "ChatGPT 实时视频陪用户完成两小时圣诞晚餐",
+            "summary": "一位用户分享自己和女儿使用 iPhone 上的 ChatGPT 实时视频做圣诞晚餐，称持续两小时以上，OpenAI 总裁 Greg Brockman 转发。它展示了实时视觉助手可以参与双手忙碌的日常任务，但并非新推出的烹饪功能或所有用户的时长保证。",
+            "source": "Greg Brockman 转发用户体验",
+            "sourceDate": "2026-12-25",
+            "url": "https://x.com/gdb/status/2136165877812953337"
+          },
+          {
+            "title": "Google AI Studio Build 累计已创建超 5000 万个应用",
+            "summary": "Google AI Studio 产品负责人 Logan Kilpatrick 今晨披露，自 2026 年 2 月中旬以来，用户直接在 Build 中创建的应用超过 5000 万个。这个数字是厂商公布的创建量，不等于上线数量、活跃用户数或商业收入。",
+            "source": "Google AI Studio 负责人 X",
+            "sourceDate": "2026-12-25",
+            "url": "https://x.com/officiallogank/status/2136213844511060276"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "editions": [
       {
