@@ -3,6 +3,40 @@ export const newsDays =
 // NEWS_DATA_START
 [
   {
+    "date": "2026-12-26",
+    "editions": [
+      {
+        "id": "daily",
+        "title": "发哥日报",
+        "time": "09:30",
+        "sample": false,
+        "items": [
+          {
+            "title": "Codex 圣诞额度第一轮基本到账，第二轮预计明早",
+            "summary": "OpenAI 的 Codex 负责人 Tibo 今晨表示，第一轮重置已基本推送，第二轮预计北京时间 12 月 27 日 08:00 前到来。尚未确认全部账号到账或第二轮已执行，用户可核对自己的用量面板。",
+            "source": "Tibo 官方 X",
+            "sourceDate": "2026-12-26",
+            "url": "https://x.com/thsottiaux/status/2136595292728484104"
+          },
+          {
+            "title": "智谱 ZCode 送 1 亿 GLM-5.4 Token，第二批今晚开领",
+            "summary": "ZCode 官号宣布圣诞限量礼包，每账号和设备两轮合计只能领取一次。第二批北京时间 12 月 27 日 00:00 开始，在最新版官方客户端弹窗领取；需切换 Start Plan 使用，12 月 28 日 09:00 到期。",
+            "source": "ZCode 官方 X",
+            "sourceDate": "2026-12-25",
+            "url": "https://x.com/zcode_ai/status/2136417258276569553"
+          },
+          {
+            "title": "DeepSeek 搜索 API 支持以文搜图、以图搜图",
+            "summary": "DeepSeek 更新开发者接口，支持文字找图、上传查询图片查相似图，还可补充文字描述或指定局部区域；返回图片和文字，计费与文字搜索一致。这是 Search API 的更新，不是面向所有普通用户新增的 App 功能。",
+            "source": "DeepSeek 官方 API 文档",
+            "sourceDate": "2026-12-25",
+            "url": "https://api-docs.deepseek.com/updates/"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "editions": [
       {
