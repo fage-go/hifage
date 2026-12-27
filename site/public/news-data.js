@@ -3,6 +3,40 @@ export const newsDays =
 // NEWS_DATA_START
 [
   {
+    "date": "2026-12-27",
+    "editions": [
+      {
+        "id": "daily",
+        "title": "发哥日报",
+        "time": "09:30",
+        "sample": false,
+        "items": [
+          {
+            "title": "Codex 第二轮圣诞额度重置信号提前出现",
+            "summary": "OpenAI 的 Codex 负责人 Tibo 于北京时间 06:21 表示预计再过 15 分钟完成重置，早于昨日预告的 08:00。截稿时仍有用户反馈未到账，不能认定全量完成，请以自己账户的用量面板为准。",
+            "source": "Tibo 官方 X",
+            "sourceDate": "2026-12-27",
+            "url": "https://x.com/thsottiaux/status/2136950577896870018"
+          },
+          {
+            "title": "AutoGPT 的 Otto 允许一次聊天选中多个本地文件夹",
+            "summary": "AutoGPT Platform v0.12.24 更新本地电脑预览功能：开始聊天时最多选四个文件夹，聊天中可以增删附加文件夹；首个文件夹固定，目前不能跨文件夹移动文件。仅适用于已开启 Local PC 预览的用户。",
+            "source": "AutoGPT 官方 GitHub 发布",
+            "sourceDate": "2026-12-26",
+            "url": "https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.24"
+          },
+          {
+            "title": "LobeHub 新版支持跨设备查看和控制 Android 手机",
+            "summary": "开源 AI 工作区 LobeHub v2.3.12 扩大桌面远程视图范围，支持其他 Mac、iOS 模拟器以及 Android 手机，并增加共享设备执行审批、记忆编辑和技能版本历史。跨设备操作需连接设备及相应权限，不是所有手机都可直接远控。",
+            "source": "LobeHub 官方 GitHub 发布",
+            "sourceDate": "2026-12-26",
+            "url": "https://github.com/lobehub/lobehub/releases/tag/v2.3.12"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-26",
     "editions": [
       {
