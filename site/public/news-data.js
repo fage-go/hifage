@@ -3,6 +3,54 @@ export const newsDays =
 // NEWS_DATA_START
 [
   {
+    "date": "2026-12-28",
+    "editions": [
+      {
+        "id": "daily",
+        "title": "发哥日报",
+        "time": "09:30",
+        "sample": false,
+        "items": [
+          {
+            "title": "Codex 第三轮圣诞额外额度重置已触发",
+            "summary": "Tibo 北京时间 08:04 发帖称，08:00 已触发这一轮重置，预计 10–15 分钟逐步传播。这是继昨日第二轮之后的新进展；个人额度是否恢复仍须在 Codex 用量页核验，暂未公布第四轮。",
+            "source": "Tibo（OpenAI）",
+            "sourceDate": "2026-12-28",
+            "url": "https://x.com/thsottiaux/status/2137338978378641753"
+          },
+          {
+            "title": "AI 画流程图，Next AI Draw.io 新对话能保留原图",
+            "summary": "0.5.3 版支持在保留当前图表的情况下开始新对话，修复大型图表接收失败和 Mermaid 连线缺失。官方同时修复了自托管服务的安全问题，建议运行 0.5.1 或 0.5.2 的站点升级。",
+            "source": "Next AI Draw.io 官方发布",
+            "sourceDate": "2026-12-28",
+            "url": "https://github.com/DayuanJiang/next-ai-draw-io/releases/tag/v0.5.3"
+          },
+          {
+            "title": "Context 让 Excel 和 CSV 在 AI 聊天里直接显示",
+            "summary": "Context Beta 新增交互图表、可排序表格和内嵌电子表格，聊天、工作文档及 iPhone 和 Android 都支持。它面向团队办公，官方提供14天试用，之后按席位计费，AI 可自带服务账号或另付费。",
+            "source": "Context 官方更新日志",
+            "sourceDate": "2026-12-27",
+            "url": "https://context.build/changelog"
+          },
+          {
+            "title": "开源短剧工作台 Wind Comic 可以交接字幕修订",
+            "summary": "14.0.0 版支持将调整过的对白、字幕时间和镜头静音状态随项目交接包传给另一套工作台，并可选择附带本地素材。新版交接格式不兼容旧版；团队协作前应备份项目与媒体。",
+            "source": "Wind Comic 官方发布",
+            "sourceDate": "2026-12-27",
+            "url": "https://github.com/ChrisChen667788/wind-comic/releases/tag/v14.0.0"
+          },
+          {
+            "title": "PI-Desktop 更新：AI 会话支持专家和定时任务复用",
+            "summary": "0.25.2 正式版引入会话专家、主机任务槽及重新设计的输入区，并支持定时复用任务指向已有会话。它是本地优先的 AI 编程工作台，适合需要让多个代理按职责协作的开发者。",
+            "source": "PI-Desktop 官方发布",
+            "sourceDate": "2026-12-27",
+            "url": "https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.2"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-27",
     "editions": [
       {
