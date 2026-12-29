@@ -3,6 +3,75 @@ export const newsDays =
 // NEWS_DATA_START
 [
   {
+    "date": "2026-12-29",
+    "editions": [
+      {
+        "id": "daily",
+        "title": "发哥日报",
+        "time": "09:30",
+        "sample": false,
+        "items": [
+          {
+            "title": "Codex Cloud 可在 iPhone、iPad 浏览器直接预览应用",
+            "summary": "OpenAI Developer 官号宣布，符合 Codex Cloud 使用条件的 Plus、Pro、Business 用户可创建并交互预览 iOS/iPadOS 应用，登录同一账号即可在手机浏览器打开私有预览链接。暂不支持 Android 或 Apple Watch；正式构建、签名和安装仍需 Mac 与 Xcode。",
+            "source": "OpenAI 官方帮助中心",
+            "sourceDate": "2026-12-29",
+            "url": "https://help.openai.com/en/articles/20001545-using-codex-cloud"
+          },
+          {
+            "title": "腾讯 WorkBuddy Code 上线微信小程序，手机也能指挥电脑写代码",
+            "summary": "同账号下可通过小程序向电脑发送文字、语音、图片或文件，跟进编程任务、处理中断和审批、查看变更。需让电脑保持开机、启动 WorkBuddy Code 并启用手机远程控制；实际任务仍在电脑执行。",
+            "source": "腾讯 WorkBuddy Code 官方文档",
+            "sourceDate": "2026-12-28",
+            "url": "https://www.workbuddy.cn/docs/workbuddycodemini/quick-start/Overview"
+          },
+          {
+            "title": "Tibo 预告 Codex 第四轮重置，并确认还有下一轮",
+            "summary": "北京时间今早07:03，Tibo 表示第四轮预计08:00前重置；08:58又确认美西次日还有一次重置。下一轮未给具体时间，不能推断明早08:00，也尚未核实第四轮全部账号到账，请以个人用量面板为准。",
+            "source": "Tibo（OpenAI）官方 X",
+            "sourceDate": "2026-12-29",
+            "url": "https://x.com/thsottiaux/status/2137714741552595054"
+          },
+          {
+            "title": "蚂蚁开源小型文档识别模型，文字、表格和公式可以一起读",
+            "summary": "DT-OCR-1.0 开放代码与权重，参数量约0.8B，支持中英文混排、复杂表格转 HTML、数学公式转 LaTeX，配合版面分析可处理文档。Apache-2.0 授权，适合自行部署做扫描件结构化，并非手机 App 或免硬件服务。",
+            "source": "蚂蚁数科 DT-OCR 官方 GitHub",
+            "sourceDate": "2026-12-28",
+            "url": "https://github.com/ant-research/DT-OCR"
+          },
+          {
+            "title": "Unsloth 更新本地 AI 工作台，图片、视频和音频更集中",
+            "summary": "v0.1.943-beta 将图片与视频整合进创作工作区，并添加独立音频页面、文件引用定位和聊天资料备份恢复。实际创作能力取决于所用模型及本地硬件，当前为测试版本。",
+            "source": "Unsloth 官方 GitHub 发布",
+            "sourceDate": "2026-12-28",
+            "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.943-beta"
+          },
+          {
+            "title": "Horizon 新闻雷达加入 Bluesky 与企业微信群推送",
+            "summary": "v2.1.0 新增 Bluesky 公开账号及关键词、按语言和时段抓取 GitHub Trending，以及企业微信群机器人投递，改进 RSS、X 内容解析与跨源去重。自建部署者仍需配置相应来源、AI 服务及机器人。",
+            "source": "Horizon 官方 GitHub 发布",
+            "sourceDate": "2026-12-28",
+            "url": "https://github.com/Thysrael/Horizon/releases/tag/v2.1.0"
+          },
+          {
+            "title": "MAGI-2 开放有声视频模型权重，普通电脑暂时难以运行",
+            "summary": "Sand.ai 开放 MAGI-2 Base 权重及推理代码，支持文本、首帧图像及多种参考输入的有声视频生成。官方原始推理配置需8张约240GB显存的GPU，开放权重限非商用，商用需另获许可。",
+            "source": "Sand.ai 官方模型卡",
+            "sourceDate": "2026-12-29",
+            "url": "https://huggingface.co/sand-ai/MAGI-2"
+          },
+          {
+            "title": "OpenAI 的 BSD 猜想研究迎来独立形式化验证新进展",
+            "summary": "滑铁卢大学数学教授 Michael Rubinstein 今晨更新独立验证：18,108个 Lean 模块编译无错误，11项挑战及解答通过两种核验器。其他检查仍在运行，人类需审核形式定义与原数学问题是否对应；这不是猜想已获学界确认。",
+            "source": "Michael Rubinstein 独立验证记录",
+            "sourceDate": "2026-12-29",
+            "url": "https://www.math.uwaterloo.ca/~mrubinst/openai_bsd/"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "editions": [
       {
