@@ -3,6 +3,54 @@ export const newsDays =
 // NEWS_DATA_START
 [
   {
+    "date": "2026-12-30",
+    "editions": [
+      {
+        "id": "daily",
+        "title": "发哥日报",
+        "time": "09:30",
+        "sample": false,
+        "items": [
+          {
+            "title": "OpenAI 分享用 Astra 给 3D 游戏制作空间音效的方法",
+            "summary": "OpenAI 发布新教程，演示 Codex 与 GPT-6.3 Astra 如何为太空站、泳池、翼装飞行场景生成独立音效，并随距离、方位及环境变化混合声音。Astra 还可试听生成结果、修改提示词再生成。这是已有 Sound 能力的新实作教程，并非又发布一个新模型。",
+            "source": "OpenAI Developers 官方博客",
+            "sourceDate": "2026-12-30",
+            "url": "https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better"
+          },
+          {
+            "title": "Google 披露两款 Gemini 4 模型的测试环境代码被复制",
+            "summary": "Google 公告称，12月24–25日其独立云测试环境遭未授权访问，涉及 Gemini 4 Hydrogen、Carbon 两款已发布模型的部分代码。官方称已阻断访问，暂未发现客户、用户或训练数据被访问的迹象，业务正常运行；尚未说明代码的具体范围。",
+            "source": "Google 官方安全公告",
+            "sourceDate": "2026-12-29",
+            "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+          },
+          {
+            "title": "Orca 新版支持不建项目就直接开启 AI 会话",
+            "summary": "v1.4.327 增加快捷会话入口，实验性 Threads V2 支持将任务稍后提醒或标为完成，聊天、终端及编辑器标签也可跨工作区移动。桌面端可在实验设置开启统一侧栏，手机端快捷会话仍待后续版本。",
+            "source": "Orca 官方 GitHub 发布",
+            "sourceDate": "2026-12-30",
+            "url": "https://github.com/stablyai/orca/releases/tag/v1.4.327"
+          },
+          {
+            "title": "OpenSpec 更新：让 AI 按任务文件跟踪执行进度",
+            "summary": "v2.5.0 将任务跟踪关联到具体任务文件，执行和验收技能可按同一份进度核对，同时缩减多项技能的常驻指令。现有使用者升级后需要更新已安装的技能；官方未给出实际任务成本节省比例。",
+            "source": "OpenSpec 官方 GitHub 发布",
+            "sourceDate": "2026-12-29",
+            "url": "https://github.com/Fission-AI/OpenSpec/releases/tag/v2.5.0"
+          },
+          {
+            "title": "HyperFrames 修复编辑视频时新图片丢失的问题",
+            "summary": "v0.10.81 修正在代码编辑区输入时刚加入的图片被移除、撤销中断后新文件丢失等问题；还优化了关键帧编辑与导出时文件处理。主要帮助使用 Studio 制作视频的创作者减少重复编辑。",
+            "source": "HyperFrames 官方 GitHub 发布",
+            "sourceDate": "2026-12-29",
+            "url": "https://github.com/heygen-com/hyperframes/releases/tag/v0.10.81"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "editions": [
       {
