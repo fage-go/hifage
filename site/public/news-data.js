@@ -3,6 +3,82 @@ export const newsDays =
 // NEWS_DATA_START
 [
   {
+    "date": "2026-12-31",
+    "editions": [
+      {
+        "id": "daily",
+        "title": "发哥日报",
+        "time": "09:30",
+        "sample": false,
+        "items": [
+          {
+            "title": "千问新图像模型可一次用10张参考图，还能直接输出透明底",
+            "summary": "Qwen-Image-3.5 集成生成与多轮编辑，支持多张人物、商品和风格参考、局部修改及原生 RGBA 透明图，适合做商品图、图标和精灵素材。官方称多轮编辑的一致性提升；可在千问 AI 平台体验或通过 API 使用，普通千问 App 的上线时间未确认。",
+            "source": "千问官方",
+            "sourceDate": "2026-12-30",
+            "url": "https://qwen.ai/blog?id=qwen-image-3.5"
+          },
+          {
+            "title": "马斯克确认 Grok 5 Beta 已向少量用户开放",
+            "summary": "马斯克今晨表示，Grok 5 的有限 Beta 测试已向选定用户开放以收集反馈。他称模型在部分 Tesla、SpaceX 内部工程测试中超过现有公开前沿模型，该说法尚无独立测试支持，未公布面向所有人的开放时间和价格。",
+            "source": "Elon Musk 官方 X",
+            "sourceDate": "2026-12-31",
+            "url": "https://x.com/elonmusk/status/2138440381725319215"
+          },
+          {
+            "title": "MiniCPM 桌面助手支持 Apple Silicon Mac 一键安装本地模型",
+            "summary": "CPM-o Desktop v0.2.75 更新本地量化模型安装及 LivePilot 语音控制，使用者可边聊天边调整或暂停电脑任务。官方推荐32GB统一内存，模型约23GiB，转换需预留约50GiB；电脑操作还需授权，后台任务是否本地运行取决于所选模型。",
+            "source": "OpenBMB 官方 GitHub 发布",
+            "sourceDate": "2026-12-30",
+            "url": "https://github.com/OpenBMB/CPM-o-Desktop/releases/tag/v0.2.75"
+          },
+          {
+            "title": "千问语音4系列上线，实时会议转写能区分说话人",
+            "summary": "阿里云百炼上架 Qwen-Audio-4 的实时交互、语音合成和识别模型。流式识别可按需区分说话人，适用于会议和访谈；合成模型可控制时长和风格，实时交互支持双向打断。当前为开发者 API 更新，不代表所有 App 已开放。",
+            "source": "阿里云百炼官方上架记录",
+            "sourceDate": "2026-12-30",
+            "url": "https://www.alibabacloud.com/help/zh/model-studio/newly-released-models"
+          },
+          {
+            "title": "Kimi 推出生命科学研究插件，能连接论文和专业数据库",
+            "summary": "插件整合科研文献检索、绘图、分析等技能及 PubMed 等数据库。用户可在 Kimi Work 或 Kimi.ai 的插件行业解决方案中安装，也可通过 Hosted Agents API 接入。官方提示仍为早期版本，科研结论必须由研究者核查。",
+            "source": "Kimi 官方博客",
+            "sourceDate": "2026-12-30",
+            "url": "https://www.kimi.ai/news/open-model-for-science"
+          },
+          {
+            "title": "MinerU 更新，减少扫描文档漏表格和重复段落",
+            "summary": "4.5.8 版改善混合方向扫描件、表格末行恢复、分栏段落重复以及漏识别文字的检查。对经常处理扫描 PDF、论文和报表的用户有帮助；使用 WebUI 的自部署用户需同步升级核心程序与 WebUI。",
+            "source": "MinerU 官方 GitHub 发布",
+            "sourceDate": "2026-12-30",
+            "url": "https://github.com/opendatalab/MinerU/releases/tag/mineru-4.5.8-released"
+          },
+          {
+            "title": "Tibo 回应 Codex 使用统计中的 Luna：消息数不是额度占用",
+            "summary": "Codex 负责人称 Luna 用于标题和进度等辅助任务，并非替代主代理处理用户任务；他估计这些辅助任务约占每周用量0.1%，不是官方测量保证。仪表盘消息次数不等于模型实际额度消耗，他也未宣布新一轮重置。",
+            "source": "Tibo（OpenAI）官方 X",
+            "sourceDate": "2026-12-31",
+            "url": "https://x.com/thsottiaux/status/2138418160546218012"
+          },
+          {
+            "title": "开发者分享 Codex 协作制作1分钟 Blender 短片的完整过程",
+            "summary": "作者公开 Fall Line 项目，记录从构思到交付约38小时、33个镜头和最终渲染约5小时37分，使用 Codex 与专职子代理协作，并由作者决定创作方向。仓库公布镜头清单、流程及素材授权，是作者自述实践，不是一键生成或独立评测。",
+            "source": "Fall Line 作者官方项目仓库",
+            "sourceDate": "2026-12-30",
+            "url": "https://github.com/Foxybotyy/fall-line"
+          },
+          {
+            "title": "中国电信星辰 Xing4.1-Flash 模型权重已在 Hugging Face 公开",
+            "summary": "官方模型卡及权重文件已经公开，标注 Apache 2.0，约285B总参数、17B激活参数，支持长上下文和智能体任务。权重文件总量约572GB，本地原精度运行需要多卡服务器；暂未确认正式 API 上线或普遍可用。",
+            "source": "星辰官方 Hugging Face 模型卡",
+            "sourceDate": "2026-12-30",
+            "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "editions": [
       {
