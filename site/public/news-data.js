@@ -3,6 +3,89 @@ export const newsDays =
 // NEWS_DATA_START
 [
   {
+    "date": "2027-01-01",
+    "editions": [
+      {
+        "id": "daily",
+        "title": "发哥日报",
+        "time": "09:30",
+        "sample": false,
+        "items": [
+          {
+            "title": "Codex 新年额度迎来完整重置",
+            "summary": "北京时间1月1日09:10，Codex 负责人 Tibo 宣布以一次完整用量重置迎接新年。第三方 AIHOT 报告其账号已恢复额度，帖文没有逐个说明套餐和到账范围，使用者仍应查看自己的用量面板。",
+            "source": "Tibo（OpenAI）官方 X",
+            "sourceDate": "2027-01-01",
+            "url": "https://x.com/thsottiaux/status/2138805081932001443"
+          },
+          {
+            "title": "Grok 5 首批第三方评测公布，综合智力指数升至60",
+            "summary": "Artificial Analysis 公布新模型测评，与 Grok 4.7 相比综合指数提高25分，在其知识工作评测中排名第一。高和最大思考模式均为60分，高思考模式在这组评测中的任务成本低57%；其综合指数与 Gemini 4 Neon（xhigh）相当，仍落后于当时领先的 Anthropic、OpenAI 模型。当前需在 SpaceX 平台申请访问。",
+            "source": "Artificial Analysis 官方测评",
+            "sourceDate": "2027-01-01",
+            "url": "https://artificialanalysis.ai/articles/grok-5"
+          },
+          {
+            "title": "Codex Desktop 确认分析数据收集存在错误，已禁用相关功能",
+            "summary": "Tibo 说明，去年6月起客户端某条 Git 差异收集路径在关闭分析数据时仍可能发送本地改动。他称训练退出设置始终受到服务端执行，误收数据此前存储但未处理，相关功能已关闭且服务端开始丢弃事件，正在删除误收数据并计划审计。尚未独立核实删除完成或单个账号受影响范围。",
+            "source": "Tibo（OpenAI）官方 X",
+            "sourceDate": "2027-01-01",
+            "url": "https://x.com/thsottiaux/status/2138705110570336332"
+          },
+          {
+            "title": "AI 剪辑工具 Videoo 开始分批公开：用文字描述要剪的视频",
+            "summary": "公司宣布 Mac 和 Windows 版开始分批开放，AI 可按文字指令寻找画面、选镜、切剪并处理音频字幕，结果保留可编辑时间线。手动编辑免费，AI 任务消耗积分；注册后能否立即使用取决于开放批次，实际效果尚未独立测试。",
+            "source": "Videoo 公司发布稿",
+            "sourceDate": "2026-12-31",
+            "url": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/videoo-an-agentic-ai-video-editor-begins-public-rollout-december-1567121"
+          },
+          {
+            "title": "Unsloth 本地 AI 创作工具加入视频拼接，改善长录音转写",
+            "summary": "新版测试版可直接拼接多段视频，更换模型时保留创作素材和设置，并修复慢电脑处理长录音时超时的问题。支持在兼容的 Mac、Windows 和 Linux 上运行；首次需取得模型，本地资源需求随模型变化。",
+            "source": "Unsloth 官方 GitHub 发布",
+            "sourceDate": "2026-12-31",
+            "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.945-beta"
+          },
+          {
+            "title": "蚂蚁开源语音模型新增本地运行路线",
+            "summary": "LLaDA3.0-Live 仓库新增 llama.cpp/GGML 本地语音通话与 Apple Silicon 的实验性离线 MLX 音频回放。模型支持中英文语音交互和打断，推荐 GGUF 模型文件约9.4GB；Mac 实验路线不等于已实现完整实时通话，运行效果取决于硬件。",
+            "source": "inclusionAI 官方 GitHub",
+            "sourceDate": "2026-12-31",
+            "url": "https://github.com/inclusionAI/LLaDA3.0-Live/commit/d1f9de13702e5eb47b99617559395e4dbfcac505"
+          },
+          {
+            "title": "阿里 Accio 联合团队公开 SkyCUA，探索更快的电脑操作 AI",
+            "summary": "SkyCUA-27B 开放权重、数据和代码，让简单点击直接行动，困难步骤再推理。作者报告平均模型推理时间有所改善，但部分任务准确率下降；目前主要面向能部署 Linux 和 CUDA 的研究与工程用户，并非现成的手机或桌面助手。",
+            "source": "Accio 团队官方 GitHub",
+            "sourceDate": "2026-12-31",
+            "url": "https://github.com/Accio-org/SkyCUA/commit/41490cd327296e3fdfae4b166487cea679f2cfa6"
+          },
+          {
+            "title": "AI 游戏素材工具 Agent Sprite Forge 支持 Codex 插件安装",
+            "summary": "v1.2.2 将 2D 角色图、动作等素材制作能力提供为 Codex 插件，减少手动安装仓库的步骤；同时增加可选 Gemini Omni 1.2 Flash 视频路线并改善 Godot、LDtk 和 GIF 相关处理。模型调用可能收费，安装插件并不代表生成免费。",
+            "source": "Agent Sprite Forge 官方 GitHub 发布",
+            "sourceDate": "2027-01-01",
+            "url": "https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.2.2"
+          },
+          {
+            "title": "专业音视频工作流迎来开源评测 OmniALE：最高配置约62分",
+            "summary": "南大与阿里千问相关团队公开88项覆盖8个领域的音视频长任务及验收工具。作者在统一环境测试不同模型和代理组合，最高62.34分（满分100）；零分的常见原因是缺少交付或未过关键验收。结果针对这套任务和工具组合，不是所有 AI 视频能力的排名。",
+            "source": "OmniALE 官方项目发布",
+            "sourceDate": "2026-12-31",
+            "url": "https://github.com/NJU-LINK/OmniALE/commit/107cad9cc6197609f4446cede042caca477702ed"
+          },
+          {
+            "title": "【观察·未证实】WorkBuddy 用户界面出现两款模型限免活动",
+            "summary": "公开用户文章附带的模型选择器截图显示，DeepSeek-V4.1-Flash 和 GLM-5.3-Flash 的限免期为12月31日至1月14日，存在每日赠送额度。媒体也报道该活动；尚未找到可独立核实的官方活动公告，各账号应以实际界面为准，不等于 API 无限免费。",
+            "source": "产品笔记（用户界面观察）",
+            "sourceDate": "2026-12-31",
+            "url": "https://www.woshipm.com/ai/6520620.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "editions": [
       {
