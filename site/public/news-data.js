@@ -3,6 +3,61 @@ export const newsDays =
 // NEWS_DATA_START
 [
   {
+    "date": "2027-01-02",
+    "editions": [
+      {
+        "id": "daily",
+        "title": "发哥日报",
+        "time": "09:30",
+        "sample": false,
+        "items": [
+          {
+            "title": "Hermes Agent 默认改用本地语音转文字，首次模型约35MB",
+            "summary": "v1.1.3 稳定版上线，官方称 TinyASR 可识别75种语言，并按所需语言下载约35MB模型。此前手动选定的语音引擎保持不变；桌面版提供 Apple Silicon Mac、Windows、Linux 安装包。本地转写不代表整个聊天或工具调用都离线，中文转写效果尚未实测。",
+            "source": "Nous Research 官方 GitHub",
+            "sourceDate": "2027-01-02",
+            "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.3"
+          },
+          {
+            "title": "Codex 误收数据删除进度更新：预计还需约5天",
+            "summary": "继上一期公布误收本地 Git 差异事件后，Tibo 于北京时间1月1日14:10称批量删除已经开始，按当时速度预计需要5天，并正在寻找加速办法。这是对原先删除时间承诺的更新，并不表示删除已经完成；个人受影响范围仍未公布。",
+            "source": "Tibo（OpenAI）官方 X",
+            "sourceDate": "2027-01-01",
+            "url": "https://x.com/thsottiaux/status/2138880492208574536"
+          },
+          {
+            "title": "OpenClaw 新年测试版尝试解决网络断开后任务中断",
+            "summary": "2027.1.1-beta.1 支持部分模型请求在网络恢复后继续，iPhone 可离线查看近期会话并排队发送消息和照片。安装流程还增加无需先绑卡的 OpenRouter 免费入门选项；免费模型与地区可用范围仍取决于服务商。当前是测试版，升级需留意配对设备默认可承载会话的变更。",
+            "source": "OpenClaw 官方 GitHub",
+            "sourceDate": "2027-01-01",
+            "url": "https://github.com/openclaw/openclaw/releases/tag/v2027.1.1-beta.1"
+          },
+          {
+            "title": "HyperFrames 更新，让导出视频更接近编辑时的预览",
+            "summary": "v0.10.86 修复导出时卡片内视频裁切、翻转后背面显示、音轨选择等偏差；编辑器内组合或解组元素时更能保持位置，部分 Figma 导入效果也得到改善。主要帮助使用 HTML 与 AI 工具制作视频的创作者减少返工，未独立测试所有场景。",
+            "source": "HeyGen HyperFrames 官方 GitHub",
+            "sourceDate": "2027-01-02",
+            "url": "https://github.com/heygen-com/hyperframes/releases/tag/v0.10.86"
+          },
+          {
+            "title": "Orca Android 测试版新增离线消息排队和任务滑动管理",
+            "summary": "0.0.90 在搭配电脑端1.4.329时，可让离线发送的任务等电脑恢复后再发出，手机端可滑动标记完成或稍后处理线程。部分能力依赖电脑端版本，更远程安装代理等功能需后续电脑端更新；Google Play 上架时间尚未确认。",
+            "source": "Orca 官方 GitHub",
+            "sourceDate": "2027-01-02",
+            "url": "https://github.com/stablyai/orca/releases/tag/android-v0.0.90"
+          },
+          {
+            "title": "DeepSeek Harness 测试版可以用文字或图片搜索图片",
+            "summary": "v0.4.1-alpha.2 新增搜索结果缩略图、侧栏 UTF-8 文件直接编辑与保存，以及删除会话时清理关联子代理和定时任务。此为 Harness 开发工具的预发布，不是 DeepSeek 聊天模型更新，也不证明服务端日志被删除。",
+            "source": "DeepSeek 官方 GitHub",
+            "sourceDate": "2027-01-01",
+            "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.2"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2027-01-01",
     "editions": [
       {
